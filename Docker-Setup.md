@@ -10,13 +10,13 @@
 4. Confirm that you see the `synbiohub/sbh3frontend` image in the `images` tab:
    <br />
    <br />
-   ![](https://github.com/SynBioHub/synbiohub3/blob/6ad6eb4c3a184c97a9177c9bf691bea3ebc9bb94/frontend/images/docker_images.png)
+   ![Docker images](https://github.com/SynBioHub/synbiohub3/blob/6ad6eb4c3a184c97a9177c9bf691bea3ebc9bb94/frontend/images/docker_images.png)
    <br />
    <br />
 5. Hover mouse over the image and click `Run`
    <br />
    <br />
-   ![Run image](./images/run_image.png)
+   ![Run image](https://github.com/SynBioHub/synbiohub3/blob/6ad6eb4c3a184c97a9177c9bf691bea3ebc9bb94/frontend/images/run_image.png)
    <br />
    <br />
 6. Expand `Optional settings` dropdown BEFORE clicking the `Run` button
