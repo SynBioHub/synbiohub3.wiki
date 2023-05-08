@@ -10,7 +10,7 @@
 4. Confirm that you see the `synbiohub/sbh3frontend` image in the `images` tab:
    <br />
    <br />
-   ![Docker image for SBH3 frontend](https://github.com/SynBioHub/synbiohub3/tree/main/frontend/images/docker_images.png)
+   ![Docker image for SBH3 frontend](frontend/images/containers.png)
    <br />
    <br />
 5. Hover mouse over the image and click `Run`
