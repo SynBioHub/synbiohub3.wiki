@@ -15,8 +15,6 @@ all dependencies by running the following command in your terminal in the /front
 
 ```bash
 yarn install
-# or
-npm install
 ```
 
 In order to connect the frontend to your backend, go to the next.config.js file.
