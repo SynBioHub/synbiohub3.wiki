@@ -2,6 +2,6 @@
 
 ## Setup
 * [Docker Setup](https://github.com/SynBioHub/synbiohub3-docker) (Recommended)
-* Manual Setup
+* [Manual Setup](https://github.com/SynBioHub/synbiohub3/wiki/Manual-Setup) (For Developers)
 
 ## Development Help
