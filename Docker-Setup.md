@@ -24,7 +24,7 @@
 8. In `Optional settings`, add an environment variable with "Variable" `backend` and "Value" `[backend address of SBH w/o ending slash]`
    <br />
    <br />
-   <img src="https://github.com/SynBioHub/synbiohub3/tree/main/frontend/images/settings.png" height="600">
+   <img src="https://github.com/SynBioHub/synbiohub3/blob/6ad6eb4c3a184c97a9177c9bf691bea3ebc9bb94/frontend/images/settings.png" height="600">
    <br />
    <br />
 9. Click `Run`
