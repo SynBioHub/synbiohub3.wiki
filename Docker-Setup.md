@@ -10,7 +10,7 @@
 4. Confirm that you see the `synbiohub/sbh3frontend` image in the `images` tab:
    <br />
    <br />
-   ![Docker image for SBH3 frontend](./images/docker_images.png)
+   ![Docker image for SBH3 frontend](https://github.com/SynBioHub/synbiohub3/tree/main/frontend/images/docker_images.png)
    <br />
    <br />
 5. Hover mouse over the image and click `Run`
@@ -24,14 +24,14 @@
 8. In `Optional settings`, add an environment variable with "Variable" `backend` and "Value" `[backend address of SBH w/o ending slash]`
    <br />
    <br />
-   <img src="./images/settings.png" height="600">
+   <img src="https://github.com/SynBioHub/synbiohub3/tree/main/frontend/images/settings.png" height="600">
    <br />
    <br />
 9. Click `Run`
 10. Go to the `Containers` section of docker desktop and verify that a container with `IMAGE` = `synbiohub/sbh3frontend:snapshot`, `STATUS` = `Running` and `PORT(S)` = `3333` exists
     <br />
     <br />
-    ![Container running (second container)](./images/containers.png)
+    ![Container running (second container)](https://github.com/SynBioHub/synbiohub3/tree/main/frontend/images/containers.png)
     <br />
     <br />
 11. Open [http://localhost:3333](http://localhost:3333) with your browser to see the frontend up and running :)
