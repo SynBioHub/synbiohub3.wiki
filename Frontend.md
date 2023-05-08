@@ -5,3 +5,4 @@
 * [Manual Setup](https://github.com/SynBioHub/synbiohub3/wiki/Manual-Setup) (For Developers)
 
 ## Development Help
+* [Making Viewing Pages with Custom JSON] (https://github.com/SynBioHub/synbiohub3/wiki/Custom-Page-JSON)
