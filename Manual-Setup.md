@@ -1,7 +1,7 @@
 ## Getting Started
 
 Note: The following instructions are for installing the frontend of SBH3, NOT THE BACKEND. For information on
-getting the SBH3 backend setup locally, please see the README in the [/backend](../backend/README.md) directory of this repo.
+getting the SBH3 backend setup locally, please see the README in the [/backend](https://github.com/SynBioHub/synbiohub3/tree/main/backend) directory of this repo.
 
 ### Manual Installation
 
