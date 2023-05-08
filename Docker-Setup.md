@@ -31,7 +31,7 @@
 10. Go to the `Containers` section of docker desktop and verify that a container with `IMAGE` = `synbiohub/sbh3frontend:snapshot`, `STATUS` = `Running` and `PORT(S)` = `3333` exists
     <br />
     <br />
-    ![Container running (second container)](https://github.com/SynBioHub/synbiohub3/tree/main/frontend/images/containers.png)
+    ![Container running (second container)](https://github.com/SynBioHub/synbiohub3/blob/6ad6eb4c3a184c97a9177c9bf691bea3ebc9bb94/frontend/images/containers.png)
     <br />
     <br />
 11. Open [http://localhost:3333](http://localhost:3333) with your browser to see the frontend up and running :)
