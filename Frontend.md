@@ -5,7 +5,7 @@
 * [Manual Setup](https://github.com/SynBioHub/synbiohub3/wiki/Manual-Setup) (For Developers)
 
 ## Development Help
-* Architecture
+* [Technologies & Structure](https://github.com/SynBioHub/synbiohub3/wiki/Architecture)
 * [Making Viewing Pages with Custom JSON](https://github.com/SynBioHub/synbiohub3/blob/main/frontend/CUSTOMIZE.md)
 
 ## Future Work
