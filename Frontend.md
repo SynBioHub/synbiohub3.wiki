@@ -12,9 +12,11 @@
 
 Although SynBioHub3's frontend is almost complete, there are still a few things that need to get done before a public release. These items are listed below:
 
-1. Finish Visualization Pages (see Custom JSON README)
-> GenericTopLevel, CombinatorialDerivation, Plan, Agent, Activity, Attachment, Sequence
+1. Finish any leftover SBOL 2 Visualization Pages (see Custom JSON README)
 2. Viewing Interface Other Properties Component (for all pages)
-3. Admin Pages
+3. Begin Work on SBOL 3 Visualization Pages
+4. Admin Pages
 > SBOLExplorer, Remote, Theme
-4. Ontobee instead of ontology mapping file (optional, but having to download the ontology mapping file for the viewing interface contributes to really long initial load times)
+5. Ontobee instead of ontology mapping file (optional, but having to download the ontology mapping file for the viewing interface contributes to really long initial load times)
+6. Address any issues leftover frontend issues
+> A potentially big one is changing the default graph prefix to be local
