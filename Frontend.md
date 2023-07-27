@@ -18,5 +18,7 @@ Although SynBioHub3's frontend is almost complete, there are still a few things 
 4. Admin Pages
 > SBOLExplorer, Remote, Theme
 5. Ontobee instead of ontology mapping file (optional, but having to download the ontology mapping file for the viewing interface contributes to really long initial load times)
-6. Address any issues leftover frontend issues
+6. Add functionality to the details table in all the JSON files
+> Add description, Add notes, Add source, Add reference
+7. Address any issues leftover frontend issues
 > A potentially big one is changing the default graph prefix to be local
