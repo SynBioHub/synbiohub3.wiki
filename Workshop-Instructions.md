@@ -1,12 +1,12 @@
-Part 1: SynBioHub deployment
+# Part 1: SynBioHub Deployment
 
 Preparation Downloads:
 
 Download Docker Desktop: 
 
-Mac: https://docs.docker.com/desktop/install/mac-install/
-Windows: https://docs.docker.com/desktop/install/windows-install/ 
-Linux: https://docs.docker.com/desktop/install/linux/ 
+[Mac](https://docs.docker.com/desktop/install/mac-install/)
+[Windows](https://docs.docker.com/desktop/install/windows-install/)
+[Linux](https://docs.docker.com/desktop/install/linux/) 
 
 Download git:
 https://git-scm.com/downloads 
