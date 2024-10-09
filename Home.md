@@ -4,4 +4,4 @@
 
 ### Backend Info
 
-### [Workshop]
+### [Workshop](https://github.com/SynBioHub/synbiohub3/wiki/Workshop-Instructions)
