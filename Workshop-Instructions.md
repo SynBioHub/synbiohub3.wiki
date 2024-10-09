@@ -29,17 +29,18 @@ If you get `docker-compose is not a valid command`, try `docker compose` with no
 
 Navigate to [http://localhost:3333/](http://localhost:3333/). This is the default URL for SynBioHub2.You should see the setup page.
 
-Brand your SynBioHub
-Choose an instance name. I’ll choose Workshop.
-Choose a welcome message. You can just leave the default. I’ll choose “Welcome to IWBDA”
-The logo still has a bug, where it doesn’t show appear when selecting one. Still trying to fix.
-Can also change the primary color of your SynBioHub
+### Brand your SynBioHub
+Choose an instance name. I’ll choose Workshop.\
+Choose a welcome message. You can just leave the default. I’ll choose “Welcome to IWBDA”\
+The logo still has a bug, where it doesn’t show appear when selecting one. Still trying to fix.\
+Can also change the primary color of your SynBioHub\
 Other things are just checkboxes for those who want some more security or other features.
 
-Some Technical Details
+### Some Technical Details
 Frontend URL is just the URL you’ll use to view. Should just keep the same.
 Backend URL is default http://localhost:7777/. Change it here. 
 URI Prefix is sort of like the address where our data is stored. Most of the time, we want to leave it the same as the frontend URL, which we’ll do here.
+### Create First Account
 
 Finally, we ‘ll make our first account. This account will default to admin.
 
