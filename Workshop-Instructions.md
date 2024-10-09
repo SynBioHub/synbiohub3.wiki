@@ -2,8 +2,7 @@
 
 Preparation Downloads:
 
-Download Docker Desktop: 
-
+Download Docker Desktop:\ 
 [Mac](https://docs.docker.com/desktop/install/mac-install/)\
 [Windows](https://docs.docker.com/desktop/install/windows-install/)\
 [Linux](https://docs.docker.com/desktop/install/linux/) 
@@ -16,11 +15,11 @@ Navigate to where you want to store this. E.g.\
 `Mkdir iwbdaworkshop`\
 `Cd iwbdaworkshop`
 
-Normally, navigate to https://github.com/SynBioHub/synbiohub2-docker 
+Navigate to [SynBioHub2 Docker](https://github.com/SynBioHub/synbiohub2-docker) 
 
-In Terminal:
-git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker
-docker-compose -f ./synbiohub2-docker/docker-compose.yml
+In Terminal:\
+`git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker`\
+`docker-compose -f ./synbiohub2-docker/docker-compose.yml`
 
 If you get docker-compose is not a valid command, try “docker compose”. No hyphen
 Newer versions of docker removed the old command
