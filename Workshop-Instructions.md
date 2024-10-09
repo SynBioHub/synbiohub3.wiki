@@ -14,10 +14,8 @@ Download [git](https://git-scm.com/downloads)
 
 Open Terminal/Command Prompt
 Navigate to where you want to store this. E.g.
-`cd work`
-
-`Mkdir iwbdaworkshop`
-
+`cd work`\
+`Mkdir iwbdaworkshop`\
 `Cd iwbdaworkshop`
 
 Normally, navigate to https://github.com/SynBioHub/synbiohub2-docker 
