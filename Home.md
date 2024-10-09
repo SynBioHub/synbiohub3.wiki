@@ -3,3 +3,5 @@
 ### [Frontend Info](https://github.com/SynBioHub/synbiohub3/wiki/Frontend)
 
 ### Backend Info
+
+### [Workshop]
