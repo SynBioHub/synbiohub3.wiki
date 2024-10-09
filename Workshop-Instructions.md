@@ -1,4 +1,4 @@
-# Part 1: SynBioHub Deployment
+# Part 1: SynBioHub Deployment and Setup
 
 Preparation Downloads:
 
@@ -8,6 +8,8 @@ Download Docker Desktop:\
 [Linux](https://docs.docker.com/desktop/install/linux/) 
 
 Download [git](https://git-scm.com/downloads)
+
+## Deployment
 
 Open Terminal/Command Prompt
 Navigate to where you want to store this. E.g.\
@@ -21,10 +23,11 @@ In Terminal:\
 `git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker`\
 `docker-compose -f ./synbiohub2-docker/docker-compose.yml`
 
-If you get docker-compose is not a valid command, try “docker compose”. No hyphen
-Newer versions of docker removed the old command
+If you get `docker-compose is not a valid command`, try `docker compose` with no hyphen. Newer versions of docker changed the command.
 
-Navigate to http://localhost:3333/. This is the default URL for SynBioHub2.You should see the setup page.
+## Setup
+
+Navigate to [http://localhost:3333/](http://localhost:3333/). This is the default URL for SynBioHub2.You should see the setup page.
 
 Brand your SynBioHub
 Choose an instance name. I’ll choose Workshop.
