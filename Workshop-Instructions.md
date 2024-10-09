@@ -25,16 +25,16 @@ In Terminal:\
 
 ![SynBioHub Terminal deployment](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop1.png)
 
+Your Docker app should also show SynBioHub2 Docker running:
+
 ## Setup
 
 Navigate to [http://localhost:3333/](http://localhost:3333/). This is the default URL for SynBioHub2. You should see the setup page.
 
 ### Brand your SynBioHub
-Instance Name and Welcome Message: 
-Choose an instance name. I’ll choose Workshop.\
-Choose a welcome message. You can just leave the default. I’ll choose “Welcome to IWBDA”\
-The logo still has a bug, where it doesn’t show appear when selecting one. Still trying to fix.\
-Can also change the primary color of your SynBioHub\
+You don't need to change anything in this section, as you can use defaults. \
+Instance Name and Welcome Message: I do like to change these to make sure they're updating correctly. You can always change these later too. \
+You can also change the primary color of your SynBioHub \
 Other things are just checkboxes for those who want some more security or other features.
 
 ### Some Technical Details
