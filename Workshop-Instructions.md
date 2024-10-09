@@ -23,6 +23,8 @@ In Terminal:\
 `git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker`\
 `docker compose -f ./synbiohub2-docker/docker-compose.yml up`
 
+![SynBioHub Terminal deployment](images/workshop1.png)
+
 ## Setup
 
 Navigate to [http://localhost:3333/](http://localhost:3333/). This is the default URL for SynBioHub2. You should see the setup page.
