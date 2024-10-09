@@ -1,6 +1,6 @@
 # Part 1: SynBioHub Deployment and Setup
 
-Preparation Downloads:
+### Preparation Downloads:
 
 Download Docker Desktop:\ 
 [Mac](https://docs.docker.com/desktop/install/mac-install/)\
@@ -27,9 +27,10 @@ If you get `docker-compose is not a valid command`, try `docker compose` with no
 
 ## Setup
 
-Navigate to [http://localhost:3333/](http://localhost:3333/). This is the default URL for SynBioHub2.You should see the setup page.
+Navigate to [http://localhost:3333/](http://localhost:3333/). This is the default URL for SynBioHub2. You should see the setup page.
 
 ### Brand your SynBioHub
+Instance Name and Welcome Message: 
 Choose an instance name. I’ll choose Workshop.\
 Choose a welcome message. You can just leave the default. I’ll choose “Welcome to IWBDA”\
 The logo still has a bug, where it doesn’t show appear when selecting one. Still trying to fix.\
