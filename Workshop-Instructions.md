@@ -23,7 +23,7 @@ In Terminal:\
 `git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker`\
 `docker compose -f ./synbiohub2-docker/docker-compose.yml up`
 
-![SynBioHub Terminal deployment](images/workshop1.png)
+![SynBioHub Terminal deployment](../images/workshop1.png)
 
 ## Setup
 
