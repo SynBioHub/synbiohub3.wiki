@@ -21,9 +21,7 @@ Navigate to [SynBioHub2 Docker](https://github.com/SynBioHub/synbiohub2-docker)
 
 In Terminal:\
 `git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker`\
-`docker-compose -f ./synbiohub2-docker/docker-compose.yml`
-
-If you get `docker-compose is not a valid command`, try `docker compose` with no hyphen. Newer versions of docker changed the command.
+`docker compose -f ./synbiohub2-docker/docker-compose.yml up`
 
 ## Setup
 
