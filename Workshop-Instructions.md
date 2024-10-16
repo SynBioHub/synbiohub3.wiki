@@ -68,44 +68,17 @@ First, install pySBOL2. `Pip install sbol2`
 
 There are 4 main parts of using SynBioHub's API - login, submit, search, and download. We will use pySBOL which will be connected to our localhost SynBioHub. Using Python, we can run these commands without needing to go to SynBioHub. Essentially, this will be useful if you would want any of your tools to connect to SynBioHub. 
 
-Example code: \ 
-![Test](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.pdf)
-![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.pdf)
+Example code: 
+![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.jpg)
 
-Create sbol document 
-`doc = Document('BBa_I0462.xml')`
-
-Connect pysbol to localhost SynBioHub (note: using something like Google Colab will not allow you to connect to localhost)
-`workshop = PartShop('http://localhost:7777/')`
-
-Login to synbiohub
-`workshop.login('dfang97', 'dba')`
-
-Submission of document
-`doc.displayId = 'workshop_test'`
-`doc.name = 'workshop_test'`
-`doc.description = 'submission for the workshop'`
-`workshop.submit(doc)`
-
-Go back to SynBioHub, login, and go to submissions.Can see the collection that was just created.
-
-Search:
-`parts = workshop.search('BBa_I0462')`
-`for part in parts:`
-    `print("Part:")`
-    `print(part)`
-    `print(type(part))`
-    `print(part.displayId)`
-    `print(part.name)`
-    `print(part.description)`
-    `print(part.type)`
-
-Download:
-doc2 = Document()
-`for part in parts:`
-    `uriparts = str(part).split('/')`
-    `uri = '/'.join(uriparts[3:])  # Join all parts after the base URL`
-    `workshop.pull(uri, doc2)`
+Steps:
+1. Create SBOL Document
+1. Connect PySBOL to Localhost SynBioHub (note: using something like Google Colab will not allow you to connect to localhost)
+1. Login to SynBioHub
+1. Submission of Document
+1. Go back to SynBioHub, Login, and go to Submission. You can then see the new collection with the added part.
+1. Search for the part using the API.
+1. Download the part with the API.
 
 Some step to download document (can’t find syntax)
 
