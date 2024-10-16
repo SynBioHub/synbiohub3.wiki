@@ -89,8 +89,10 @@ Link to Github: [Template](https://github.com/SynBioHub/Plugin-Visual-Test)
 Navigate to the same folder as before in Terminal and `git clone` \
 Open in VS code
 
-In Terminal: `docker run --publish 8080:5000 --detach --name python-test-plug synbiohub/plugin-visual-test:snapshot` \ 
-Go to docker to see it running \ 
+In Terminal: `docker run --publish 8080:5000 --detach --name python-test-plug synbiohub/plugin-visual-test:snapshot`
+
+Go to docker to see it running 
+
 Go to admin page of SynBioHub and go to plugins, enter in url `http://localhost:8888/` into the new entry
 
 Go to view page of the part we submitted and view the plugin
