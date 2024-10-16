@@ -68,9 +68,6 @@ First, install pySBOL2. `Pip install sbol2`
 
 There are 4 main parts of using SynBioHub's API - login, submit, search, and download. We will use pySBOL which will be connected to our localhost SynBioHub. Using Python, we can run these commands without needing to go to SynBioHub. Essentially, this will be useful if you would want any of your tools to connect to SynBioHub. 
 
-Example code: 
-![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.jpg)
-
 Steps:
 1. Create SBOL Document
 1. Connect PySBOL to Localhost SynBioHub (note: using something like Google Colab will not allow you to connect to localhost)
@@ -80,20 +77,22 @@ Steps:
 1. Search for the part using the API.
 1. Download the part with the API.
 
-Some step to download document (can’t find syntax)
+Example code: 
+![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.jpg)
 
 # Part 3: Plugin Development
 
-Link to github: https://github.com/SynBioHub/Plugin-Visual-Test
-Navigate to same folder as before in Terminal and do git clone
-Open in VS code as a template
+A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using a template. 
 
-`docker run --publish 8080:5000 --detach --name python-test-plug synbiohub/plugin-visual-test:snapshot`
+Link to Github: [Template](https://github.com/SynBioHub/Plugin-Visual-Test) 
 
-Go to docker to see it running
+Navigate to the same folder as before in Terminal and `git clone` \
+Open in VS code
 
-Go to admin page of SynBioHub and go to plugins, enter in url http://localhost:8888/ into the new entry
+In Terminal: `docker run --publish 8080:5000 --detach --name python-test-plug synbiohub/plugin-visual-test:snapshot` \ 
+Go to docker to see it running \ 
+Go to admin page of SynBioHub and go to plugins, enter in url `http://localhost:8888/` into the new entry
 
-Go to view page of part we submitted and view the plugin
+Go to view page of the part we submitted and view the plugin
 
 Add in some code about the plugin to change how it views
