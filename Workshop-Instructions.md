@@ -59,13 +59,18 @@ We will use pySBOL2 for this part of the workshop
 Open a python environment. \
 I will use Anaconda’s Jupyter notebook. Install [Anaconda](https://docs.anaconda.com/anaconda/install/)
 
-First, install pySBOL2. Pip install sbol2
+[Part we'll be using for the demo](https://github.com/SynBioDex/SBOLTestSuite/blob/master/SBOL2/BBa_I0462.xml) \
+We need to move the part into the same folder as the Jupyter notebook. 
 
-From sbol2 import *
+First, install pySBOL2. `Pip install sbol2`
 
-Link to part we’ll be testing
+`From sbol2 import *`
 
-4 parts of the API - login, submit, search, and download
+There are 4 main parts of using SynBioHub's API - login, submit, search, and download. We will use pySBOL which will be connected to our localhost SynBioHub. Using Python, we can run these commands without needing to go to SynBioHub. Essentially, this will be useful if you would want any of your tools to connect to SynBioHub. 
+
+Example code: \ 
+![Test](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.pdf)
+![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.pdf)
 
 Create sbol document 
 `doc = Document('BBa_I0462.xml')`
