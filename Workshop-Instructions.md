@@ -23,7 +23,7 @@ In Terminal:\
 `git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker`\
 `docker compose -f ./synbiohub2-docker/docker-compose.yml up`
 
-![SynBioHub Terminal deployment](https://github.com/SynBioHub/synbiohub3/blob/main/workshop/images/workshop1.png)
+![SynBioHub Terminal Deployment](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop1.png)
 
 Your Docker app should also show SynBioHub2 Docker running:
 
