@@ -36,19 +36,19 @@ You don't need to change anything in this section, as you can use defaults. \
 Instance Name and Welcome Message: I do like to change these to make sure they're updating correctly. You can always change these later too. \
 You can also change the primary color of your SynBioHub
 
-![Brand your SynBioHub](https://github.com/SynBioHub/synbiohub3/blob/main/workshop/images/workshop2.png)
+![Brand your SynBioHub](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop2.png)
 
 ### Some Technical Details
 Frontend URL is just the URL you’ll use to view. Keep it the same. \
 Change the Backend URL to http://localhost:7777/. \
 URI Prefix can be described as the location where our data is stored. Most of the time, we want to it to be the same as the frontend URL, which we’ll do here.
 
-![Some Technical Details](https://github.com/SynBioHub/synbiohub3/blob/main/workshop/images/workshop3.png)
+![Some Technical Details](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop3.png)
 
 ### Create First Account
 Finally, we ‘ll make our first account. This account will default to admin.
 
-![Create First Account](https://github.com/SynBioHub/synbiohub3/blob/main/workshop/images/workshop4.png)
+![Create First Account](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop4.png)
 
 With that, we have set up and deployed SynBioHub.
 
