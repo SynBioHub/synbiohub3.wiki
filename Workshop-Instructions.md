@@ -84,7 +84,7 @@ Example code:
 
 A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using a template. 
 
-Link to Github: [Template](https://github.com/SynBioHub/Plugin-Visual-Test) 
+Link to Github: [Plugin Template](https://github.com/SynBioHub/Plugin-Visual-Test) 
 
 Navigate to the same folder as before in Terminal and `git clone` \
 Open in VS code
