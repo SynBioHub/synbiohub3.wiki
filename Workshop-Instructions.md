@@ -98,3 +98,7 @@ Go to admin page of SynBioHub and go to plugins, enter in url `http://localhost:
 Go to view page of the part we submitted and view the plugin
 
 Add in some code about the plugin to change how it views
+
+Stop docker above for SBH. add another -f docker compose to add in plugin
+
+Take in component, go to sequence,visualize GC content or percent of A, G, C, T
