@@ -91,7 +91,11 @@ Open in VS code
 
 In Terminal: `docker run --publish 8080:5000 --detach --name python-test-plug synbiohub/plugin-visual-test:snapshot`
 
+![Plugin terminal screenshot](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop5.png)
+
 Go to docker to see it running 
+
+![Plugin Docker](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop6.png)
 
 Go to admin page of SynBioHub and go to plugins, enter in url `http://localhost:8888/` into the new entry
 
