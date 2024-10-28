@@ -61,9 +61,9 @@ I will use Anaconda’s Jupyter notebook. Install [Anaconda](https://docs.anacon
 [Part we'll be using for the demo](https://github.com/SynBioDex/SBOLTestSuite/blob/master/SBOL2/BBa_I0462.xml) \
 We need to move the part into the same folder as the Jupyter notebook. 
 
-First, install pySBOL2. `Pip install sbol2`
+First, install pySBOL2. `pip install sbol2`
 
-`From sbol2 import *`
+`from sbol2 import *`
 
 There are 4 main parts of using SynBioHub's API - login, submit, search, and download. We will use pySBOL which will be connected to our localhost SynBioHub. Using Python, we can run these commands without needing to go to SynBioHub. Essentially, this will be useful if you would want any of your tools to connect to SynBioHub. 
 
@@ -97,10 +97,10 @@ In order for our plugin to be connected to SynBioHub, we need to add its Dockerf
 Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml) \ 
 Move the downloaded .yml file into the same directory as everything else. 
 
-Once the necessary changes are made to the plugin, we need to build a new docker image of the plugin: \ 
+Once the necessary changes are made to the plugin, we need to build a new docker image of the plugin:\ 
 `docker build -t synbiohub/plugin-visual-test:snapshot .`
 
-Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` and the run the new command. \ 
+Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` and the run the new command.\ 
 `docker compose -f ./synbiohub2-docker/docker-compose.yml -f ./docker-compose.pluginVisualTest.yml up`
 
 Docker should show it running in parallel with the rest of SynBioHub now. 
