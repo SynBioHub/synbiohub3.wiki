@@ -99,6 +99,8 @@ Go to docker to see it running
 
 Go to admin page of SynBioHub and go to plugins, enter in url `http://localhost:8888/` into the new entry
 
+[Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml)
+
 Go to view page of the part we submitted and view the plugin
 
 Add in some code about the plugin to change how it views
