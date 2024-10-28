@@ -81,29 +81,34 @@ Example code:
 
 # Part 3: Plugin Development
 
-A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using a template. 
+A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using our template.
 
-Link to Github: [Plugin Template](https://github.com/SynBioHub/Plugin-Visual-Test) 
+I will be using Visual Studio Code to edit the plugin, but any Python editor would work. [Download Visual Studio Code](https://code.visualstudio.com/download)
 
-Navigate to the same folder as before in Terminal and `git clone` \
-Open in VS code
+Now, we need to add our plugin code to the same directory as before. Open a new Terminal for this.
 
-In Terminal: `docker run --publish 8080:5000 --detach --name python-test-plug synbiohub/plugin-visual-test:snapshot`
+Link to Github: [Plugin Template](https://github.com/SynBioHub/Plugin-Visual-Test) \
+`git clone https://github.com/SynBioHub/Plugin-Visual-Test.git` \
+Open the new folder and open the app in VS code: \ `cd Plugin-Visual-Test` \ `code app.py` 
 
-![Plugin terminal screenshot](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop5.png)
+For the plugin, there are 3 distinct endpoints: status, evaluate, and run. Status checks if it's currently running. Evaluate does the calculations for the plugin and run returns the result back to SynBioHub.
 
-Go to docker to see it running 
+In order for our plugin to be connected to SynBioHub, we need to add its Dockerfile to the same directory as the SynBioHub Dockerfile.
+Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml) \ 
+Move the downloaded .yml file into the same directory as everything else. 
 
-![Plugin Docker](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop6.png)
+Once the necessary changes are made to the plugin, we need to build a new docker image of the plugin: \ 
+`docker build -t synbiohub/plugin-visual-test:snapshot .`
 
-Go to admin page of SynBioHub and go to plugins, enter in url `http://localhost:8888/` into the new entry
+Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` and the run the new command. \ 
+`docker compose -f ./synbiohub2-docker/docker-compose.yml -f ./docker-compose.pluginVisualTest.yml up`
 
-[Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml)
+Docker should show it running in parallel with the rest of SynBioHub now. 
 
-Go to view page of the part we submitted and view the plugin
+Go to `http://localhost:8081/status' to make sure the plugin is running. 
 
-Add in some code about the plugin to change how it views
+Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://localhost:5000/` into a new entry.
 
-Stop docker above for SBH. add another -f docker compose to add in plugin
+Go to submissions and view the page of the part we submitted to view the plugin. 
 
 Take in component, go to sequence,visualize GC content or percent of A, G, C, T
