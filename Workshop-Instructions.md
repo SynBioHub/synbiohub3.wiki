@@ -11,12 +11,12 @@ Download [git](https://git-scm.com/downloads)
 
 ## Deployment
 
-Open Terminal/Command Prompt
+Open Terminal/Command Prompt and Docker
 Navigate to where you want to store this. E.g.\
 `mkdir iwbdaworkshop`\
 `cd iwbdaworkshop`
 
-Navigate to [SynBioHub2 Docker](https://github.com/SynBioHub/synbiohub2-docker) 
+[SynBioHub2 Docker](https://github.com/SynBioHub/synbiohub2-docker) 
 
 In Terminal:\
 `git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker`\
