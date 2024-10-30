@@ -77,7 +77,7 @@ Steps:
 1. Download the part with the API.
 
 Example code: 
-![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.jpg)
+![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoAPI.jpg)
 
 # Part 3: Plugin Development
 
