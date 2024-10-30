@@ -98,6 +98,7 @@ Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-doc
 Move the downloaded `.yml` file into the same directory as everything else. 
 
 Once the necessary changes are made to the plugin, we need to build a new docker image of the plugin: <br> 
+`cd Plugin-Visual-Test` <br>
 `docker build -t synbiohub/plugin-visual-test:snapshot .`
 
 Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` and the run the new command. <br> 
