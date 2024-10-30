@@ -112,7 +112,7 @@ Docker should show it running in parallel with the rest of SynBioHub now.
 
 Go to `http://localhost:8081/status' to make sure the plugin is running. 
 
-Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://pluginVisualTest:5000/` into a new entry.
+Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://pluginVisualTest:5000/` into a new entry. Since we restarted SynBioHub, it will redirect you to login again.
 ![plugin admin](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop9.png)
 
 Go to submissions and view the page of the part we submitted to view the plugin. 
