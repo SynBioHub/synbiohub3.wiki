@@ -104,7 +104,7 @@ Once the necessary changes are made to the plugin, we need to build a new docker
 `cd Plugin-Visual-Test` <br>
 `docker build -t synbiohub/plugin-visual-test:snapshot .`
 
-Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` and the run the new command. <br> 
+Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` or `ctrl + shift + c` for Windows and the run the new command. <br> 
 `docker compose -f ./synbiohub2-docker/docker-compose.yml -f ./docker-compose.pluginVisualTest.yml up`
 
 Docker should show it running in parallel with the rest of SynBioHub now.
