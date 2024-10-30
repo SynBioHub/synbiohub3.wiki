@@ -77,7 +77,7 @@ Steps:
 1. Download the part with the API.
 
 Example code: 
-![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoAPI.jpg)
+![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoPt2.jpg)
 
 # Part 3: Plugin Development
 
@@ -97,23 +97,18 @@ In order for our plugin to be connected to SynBioHub, we need to add its Dockerf
 Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml) <br> 
 Move the downloaded `.yml` file into the same directory as everything else. 
 
-Now, your iwbdaworkshop directory should look like this:
-![iwbdaworkshop directory](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop7.png)
-
 Once the necessary changes are made to the plugin, we need to build a new docker image of the plugin: <br> 
-`cd Plugin-Visual-Test` <br>
 `docker build -t synbiohub/plugin-visual-test:snapshot .`
 
-Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` or `ctrl + shift + c` for Windows and the run the new command. <br> 
+Next, we need to add our new plugin to the docker container of SynBioHub. Navigate to the original Terminal where SynBioHub should still be running. Stop it using `ctrl + c` and the run the new command. <br> 
+Inside the directory, you should see the 
 `docker compose -f ./synbiohub2-docker/docker-compose.yml -f ./docker-compose.pluginVisualTest.yml up`
 
-Docker should show it running in parallel with the rest of SynBioHub now.
-![docker](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop8.png)
+Docker should show it running in parallel with the rest of SynBioHub now. 
 
 Go to `http://localhost:8081/status' to make sure the plugin is running. 
 
-Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://pluginVisualTest:5000/` into a new entry in the Rendering section. Since we restarted SynBioHub, it will redirect you to login again.
-![plugin admin](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop9.png)
+Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://localhost:5000/` into a new entry.
 
 Go to submissions and view the page of the part we submitted to view the plugin. 
 
