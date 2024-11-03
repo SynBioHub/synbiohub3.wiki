@@ -1,10 +1,11 @@
+## GitHub does not allow opening links in new tabs.
+
 # Part 1: SynBioHub Deployment and Setup
 
 ### Preparation Downloads:
 
 Download Docker Desktop: \
 [Mac](https://docs.docker.com/desktop/install/mac-install/)\
-<a href="https://docs.docker.com/desktop/install/mac-install/" target="_blank">Mac</a> <br>
 [Windows](https://docs.docker.com/desktop/install/windows-install/)\
 [Linux](https://docs.docker.com/desktop/install/linux/) 
 
