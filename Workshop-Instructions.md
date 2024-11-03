@@ -78,6 +78,12 @@ Steps:
 1. Search for the part using the API.
 1. Download the part with the API.
 
+Before the download step, we want to first make the collection public. To make the collection public:
+1. Navigate to the Submission page.
+1. Check the box for the collection.
+1. In the header, click Publish. 
+1. In the pop up box, click as new, then Publish. 
+
 Example code: 
 ![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoAPI.jpg)
 
