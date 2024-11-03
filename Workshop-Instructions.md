@@ -4,6 +4,7 @@
 
 Download Docker Desktop: \
 [Mac](https://docs.docker.com/desktop/install/mac-install/)\
+<a href="https://docs.docker.com/desktop/install/mac-install/" target="_blank">Mac</a>
 [Windows](https://docs.docker.com/desktop/install/windows-install/)\
 [Linux](https://docs.docker.com/desktop/install/linux/) 
 
