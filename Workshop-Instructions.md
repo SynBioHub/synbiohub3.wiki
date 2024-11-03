@@ -40,9 +40,10 @@ You can also change the primary color of your SynBioHub
 ![Brand your SynBioHub](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop2.png)
 
 ### Some Technical Details
-Frontend URL is just the URL you’ll use to view. Keep it the same. \
-Change the Backend URL to http://localhost:7777/. \
-URI Prefix can be described as the location where our data is stored. Most of the time, we want to it to be the same as the frontend URL, which we’ll do here.
+These technical details should be kept as the default unless you know you want to change them. 
+The Frontend URL is just the URL you’ll use to view.
+The Backend URL is the URL to access the API.
+The URI Prefix can be described as the location where our data is stored. Most of the time, we want to it to be the same as the frontend URL.
 
 ![Some Technical Details](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop3.png)
 
@@ -119,7 +120,7 @@ Inside the directory, you should see the
 Docker should show it running in parallel with the rest of SynBioHub now.
 ![docker](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop8.png) 
 
-Go to `http://localhost:8081/status' to make sure the plugin is running. 
+Go to `http://localhost:8081/status` to make sure the plugin is running. 
 
 Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://pluginVisualTest:5000/` into a new entry in the Rendering section.
 ![rendering](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop9.png)
