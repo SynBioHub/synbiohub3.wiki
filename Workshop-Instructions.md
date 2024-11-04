@@ -99,9 +99,13 @@ Now, we need to add our plugin code to the same directory as before. Open a new 
 
 Link to Github: [Plugin Template](https://github.com/SynBioHub/Plugin-Visual-Test) \
 `git clone https://github.com/SynBioHub/Plugin-Visual-Test.git` \
-Open the new folder and open the app in VS code: <br> `cd Plugin-Visual-Test` <br> `code app.py` 
+Open the new folder and open the Plugin code in VSCode: <br> `cd Plugin-Visual-Test` <br> `code -a .` 
 
 For the plugin, there are 3 distinct endpoints: status, evaluate, and run. Status checks if it's currently running. Evaluate does the calculations for the plugin and run returns the result back to SynBioHub.
+
+Steps for creating the plugin: <br>
+1. On the evaluate, change the accepted file types to only "Sequence".
+1. Open the Dockerfile 
 
 In order for our plugin to be connected to SynBioHub, we need to add its Dockerfile to the same directory as the SynBioHub Dockerfile.
 Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml) <br> 
