@@ -78,6 +78,7 @@ Steps:
 1. Go back to SynBioHub, Login, and go to Submission. You can then see the new collection with the added part.
 1. Search for the part using the API.
 1. Download the part with the API.
+1. Go to the file directory to view the downloaded SBOL file. 
 
 Before the download step, we want to first make the collection public. To make the collection public:
 1. Navigate to the Submission page.
