@@ -117,7 +117,11 @@ The last file is the `Test.html` file. This is the output result.
 We'll edit the Dockerfile first. <br>
 We are missing a couple of python libraries, so we'll add the two install commands for pysbol2 and matplotlib. 
 
+![dockerfile](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop10.png)
+
 Afterwards, we need to add the corresponding libraries to the `requirements.txt` file. 
+
+![requirements](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop11.png)
 
 Now, we can move on to the `app.py` file: <br>
 1. On the evaluate endpoint, change the accepted file types to only "Sequence".
@@ -224,6 +228,8 @@ result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_st
 
 11. Remove all unused code. 
 11. The final step is to edit the Test.html file to only display the `CHART_IMAGE`
+
+![testhtml](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop12.png)
 
 In order for our plugin to be connected to SynBioHub, we need to add its Dockerfile to the same directory as the SynBioHub Dockerfile.
 Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml) <br> 
