@@ -245,6 +245,7 @@ Docker should show it running in parallel with the rest of SynBioHub now.
 
 Go to `http://localhost:8081/status` to make sure the plugin is running. 
 
+Since we reloaded SynBioHub, we need to refresh back to the home page and re-login. The errors are expected, since the server was restarted.<br>
 Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://pluginVisualTest:5000/` into a new entry in the Rendering section.
 ![rendering](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop9.png)
 
