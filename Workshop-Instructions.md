@@ -75,20 +75,21 @@ First, install pySBOL2. `pip install sbol2`
 There are 4 main parts of using SynBioHub's API - login, submit, search, and download. We will use pySBOL which will be connected to our localhost SynBioHub. Using Python, we can run these commands without needing to go to SynBioHub. Essentially, this will be useful if you would want any of your tools to connect to SynBioHub. 
 
 Steps:
-1. Create SBOL Document
-1. Connect PySBOL to Localhost SynBioHub (note: using something like Google Colab will not allow you to connect to localhost)
-1. Login to SynBioHub
-1. Submission of Document
-1. Go back to SynBioHub, Login, and go to Submission. You can then see the new collection with the added part.
+1. Create SBOL Document with the downloaded part.
+1. Connect PySBOL to Localhost SynBioHub (note: using something like Google Colab will not allow you to connect to localhost).
+1. Login to SynBioHub.
+1. Submit the Document.
+1. Go back to SynBioHub, Login, and go to Submissions. You can then see the new collection with the added part.
 1. Search for the part using the API.
+1. Before the download step, we want to first make the collection public. To make the collection public:
+    1. Navigate to the Submission page.
+    1. Check the box for the collection.
+    1. In the header, click Publish. 
+    1. In the pop up box, click as new, then Publish. 
+1. Create a new PartShop connected directly to the newly formed public collection.
 1. Download the part with the API.
 1. Go to the file directory to view the downloaded SBOL file. 
 
-Before the download step, we want to first make the collection public. To make the collection public:
-1. Navigate to the Submission page.
-1. Check the box for the collection.
-1. In the header, click Publish. 
-1. In the pop up box, click as new, then Publish. 
 
 Example code: 
 ![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoAPI.jpg)
