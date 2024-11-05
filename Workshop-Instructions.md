@@ -134,7 +134,7 @@ from io import BytesIO  # To handle in-memory bytes for image saving
 
 ```python
 def nucleotide_percentage(dna_sequence):
-    dna_sequence = dna_sequence.lower()
+    dna_sequence = dna_sequence.upper()
     
     valid_nucleotides = "ATCG"
     filtered_sequence = [char for char in dna_sequence if char in valid_nucleotides]
