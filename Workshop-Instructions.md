@@ -96,7 +96,7 @@ Example code:
 
 # Part 3: Plugin Development
 
-A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using our template. For this example, the plugin will look at sequence parts and return a histogram of the A, C, T, and G composition of the sequence.
+A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using our template. For this example, the plugin will look at sequence parts and return a bar chart of the A, C, T, and G composition of the sequence.
 
 I will be using Visual Studio Code to edit the plugin, but any Python editor would work. [Download Visual Studio Code](https://code.visualstudio.com/download)
 
