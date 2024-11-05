@@ -61,8 +61,12 @@ We will use pySBOL2 for this part of the workshop
 Open a python environment. \
 I will use Anaconda’s Jupyter notebook. Install [Anaconda](https://docs.anaconda.com/anaconda/install/)
 
+Open Jupyter Notebook and navigate to your `iwbdaworkshop` folder.
+
 [Part we'll be using for the demo](https://github.com/SynBioDex/SBOLTestSuite/blob/master/SBOL2/BBa_I0462.xml) \
 We need to move the part into the same folder as the Jupyter notebook. 
+
+Open a Jupyter Notebook. 
 
 First, install pySBOL2. `pip install sbol2`
 
