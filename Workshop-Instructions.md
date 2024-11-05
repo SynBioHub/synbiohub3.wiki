@@ -96,7 +96,7 @@ Example code:
 
 # Part 3: Plugin Development
 
-A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using our template.
+A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using our template. For this example, the plugin will look at sequence parts and return a histogram of the A, C, T, and G composition of the sequence.
 
 I will be using Visual Studio Code to edit the plugin, but any Python editor would work. [Download Visual Studio Code](https://code.visualstudio.com/download)
 
@@ -108,9 +108,122 @@ Open the new folder and open the Plugin code in VSCode: <br> `cd Plugin-Visual-T
 
 For the plugin, there are 3 distinct endpoints: status, evaluate, and run. Status checks if it's currently running. Evaluate does the calculations for the plugin and run returns the result back to SynBioHub.
 
-Steps for creating the plugin: <br>
-1. On the evaluate, change the accepted file types to only "Sequence".
-1. Open the Dockerfile 
+There are 4 files of note for the plugin. <br>
+The first is `app.py`. This will be where we edit most of our code. <br>
+The second is the Dockerfile. This contains the instructions for how to run the plugin as a Docker container. <br>
+The third is the `requirements.txt` file. This contains the Python libraries we need. <br>
+The last file is the `Test.html` file. This is the output result. 
+
+We'll edit the Dockerfile first. <br>
+We are missing a couple of python libraries, so we'll add the two install commands for pysbol2 and matplotlib. 
+
+Afterwards, we need to add the corresponding libraries to the `requirements.txt` file. 
+
+Now, we can move on to the `app.py` file: <br>
+1. On the evaluate endpoint, change the accepted file types to only "Sequence".
+1. Add our imports that we need. On top of the pySBOL2 and matplotlib we installed, we need to add some IO libraries as well for the bar chart.
+
+```python
+from sbol2 import *
+import matplotlib.pyplot as plt  # Import pyplot explicitly for plotting
+import base64  # To encode the image in base64
+from io import BytesIO  # To handle in-memory bytes for image saving
+```
+
+3. Write in our 2 helper functions. The first helper function is to calculate the percentage of A, C, G, and T given a DNA sequence as a string.
+
+```python
+def nucleotide_percentage(dna_sequence):
+    dna_sequence = dna_sequence.lower()
+    
+    valid_nucleotides = "ATCG"
+    filtered_sequence = [char for char in dna_sequence if char in valid_nucleotides]
+    
+    total_length = len(filtered_sequence)
+    
+    g_count = filtered_sequence.count('G')
+    c_count = filtered_sequence.count('C')
+    a_count = filtered_sequence.count('A')
+    t_count = filtered_sequence.count('T')
+    
+    # Avoid division by zero
+    if total_length == 0:
+        return {
+            'G': 0.0,
+            'C': 0.0,
+            'A': 0.0,
+            'T': 0.0
+        }
+
+    g_percentage = (g_count / total_length) * 100
+    c_percentage = (c_count / total_length) * 100
+    a_percentage = (a_count / total_length) * 100
+    t_percentage = (t_count / total_length) * 100
+    
+    return {
+        'G': g_percentage,
+        'C': c_percentage,
+        'A': a_percentage,
+        'T': t_percentage
+    }
+```
+
+4. The second helper function is to create the chart. 
+
+```python
+def create_chart(data_percents):
+    labels = ['G', 'C', 'A', 'T']
+    values = [data_percents['G'], data_percents['C'], data_percents['A'], data_percents['T']]
+    
+    plt.figure(figsize=(8, 5))
+    plt.bar(labels, values)
+    plt.ylim(0, 100)
+    plt.xlabel('Nucleotide')
+    plt.ylabel('Percentage (%)')
+    plt.title('Nucleotide Composition')
+    
+    # Annotate each bar with the percentage value
+    for i, v in enumerate(values):
+        plt.text(i, v + 1, f"{v:.1f}%", ha='center')
+    
+    # Save the plot to a BytesIO object in memory
+    buffer = BytesIO()
+    plt.savefig(buffer, format="png")
+    plt.close()
+    buffer.seek(0)
+    
+    # Encode the image as a base64 string
+    img_str = base64.b64encode(buffer.getvalue()).decode("utf-8")
+    buffer.close()
+    return img_str
+```
+
+Finally, we can edit the `/run` endpoint. Similar to what we did with the Python API section previously, we want to connect the plugin to SynBioHub to get the sequence.
+
+5. First, we need to get the displayId from the part. This is located in the given URI. So, we can just split the URI string to get the displayId. 
+5. Next, we connect the PartShop to SynBioHub. Note, we use `synbiohub:7777` instead of `localhost:7777` because the Plugin and SynBioHub are on different Virtual machines. They are not on the same localhost.
+5. A new SBOL document is created, and the sequence element is pulled to the SBOL document. The actual sequence is extracted. 
+5. Using the first helper function, the percentages are calculated. 
+5. Using the second helper function, the percentages are converted into a bar chart.
+5. Finally, the bar chart is displayed in the output file. 
+
+```python
+url = url.replace("localhost:3333", "synbiohub:7777")
+displayId = url.split("/")[-2]
+parts = PartShop('http://synbiohub:7777/public/test_collection')
+doc = Document()
+parts.pull(displayId, doc)
+sequence_string = ""
+for sequence in doc.sequences:
+    sequence_string = sequence.elements
+             
+data_percents = nucleotide_percentage(sequence_string)
+img_str = create_chart(data_percents)
+result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
+```
+
+11. The final step is to edit the Test.html file to only display the `CHART_IMAGE`
+
 
 In order for our plugin to be connected to SynBioHub, we need to add its Dockerfile to the same directory as the SynBioHub Dockerfile.
 Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml) <br> 
