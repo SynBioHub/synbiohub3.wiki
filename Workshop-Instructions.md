@@ -100,7 +100,7 @@ A lot of people want to develop plugins to personalize their SynBioHub. This sec
 
 I will be using Visual Studio Code to edit the plugin, but any Python editor would work. [Download Visual Studio Code](https://code.visualstudio.com/download)
 
-Now, we need to add our plugin code to the same directory as before. Open a new Terminal for this.
+Now, we need to add our plugin code to the same directory as before. Open a new Terminal for this. Navigate to the iwbdaworkshop directory.
 
 Link to Github: [Plugin Template](https://github.com/SynBioHub/Plugin-Visual-Test) \
 `git clone https://github.com/SynBioHub/Plugin-Visual-Test.git` \
