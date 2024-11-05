@@ -222,8 +222,8 @@ img_str = create_chart(data_percents)
 result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
 ```
 
+11. Remove all unused code. 
 11. The final step is to edit the Test.html file to only display the `CHART_IMAGE`
-
 
 In order for our plugin to be connected to SynBioHub, we need to add its Dockerfile to the same directory as the SynBioHub Dockerfile.
 Download it here: [Plugin DockerFile](https://github.com/SynBioHub/synbiohub-docker/blob/master/docker-compose.pluginVisualTest.yml) <br> 
