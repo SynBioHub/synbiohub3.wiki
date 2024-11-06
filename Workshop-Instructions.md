@@ -135,8 +135,8 @@ from io import BytesIO  # To handle in-memory bytes for image saving
 
 Finally, we can edit the `/run` endpoint. Similar to what we did with the Python API section previously, we want to connect the plugin to SynBioHub to get the sequence.
 
-4. For the first section of this endpoint, before 
-5. First, we need to get the displayId from the part. This is located in the given URI. So, we can just split the URI string to get the displayId. 
+4. For the first section of this endpoint, before the try, we can leave all of this as is. Also, remove all of the result.replace lines of code in the 
+5. We need to get the displayId from the part. This is located in the given URI. So, we can just split the URI string to get the displayId. 
 5. Next, we connect the PartShop to SynBioHub. Note, we use `synbiohub:7777` instead of `localhost:7777` because the Plugin and SynBioHub are on different Virtual machines. They are not on the same localhost.
 5. A new SBOL document is created, and the sequence element is pulled to the SBOL document. The actual sequence is extracted. 
 5. Using the first helper function, the percentages are calculated. 
@@ -144,22 +144,30 @@ Finally, we can edit the `/run` endpoint. Similar to what we did with the Python
 5. Finally, the bar chart is displayed in the output file. 
 
 ```python
-url = url.replace("localhost:3333", "synbiohub:7777")
-displayId = url.split("/")[-2]
-parts = PartShop('http://synbiohub:7777/public/test_collection')
-doc = Document()
-parts.pull(displayId, doc)
-sequence_string = ""
-for sequence in doc.sequences:
-    sequence_string = sequence.elements
-             
-data_percents = nucleotide_percentage(sequence_string)
-img_str = create_chart(data_percents)
-result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
+try:
+        # ~~~~~~~~~~~~ REPLACE THIS SECTION WITH OWN RUN CODE ~~~~~~~~~~~~~~~~~~~
+        with open(filename, 'r') as htmlfile:
+            result = htmlfile.read()
+
+        # put in the url, uri, and instance given by synbiohub
+        url = url.replace("localhost:3333", "synbiohub:7777")
+        displayId = url.split("/")[-2]
+        parts = PartShop('http://synbiohub:7777/public/test_collection')
+        doc = Document()
+        parts.pull(displayId, doc)
+        sequence_string = ""
+        for sequence in doc.sequences:
+            sequence_string = sequence.elements
+                    
+        data_percents = nucleotide_percentage(sequence_string)
+        img_str = create_chart(data_percents)
+        result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
+        # ~~~~~~~~~~~~~~~~~~~~~~~~~~ END SECTION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+        return result
 ```
 
-
-4. Write in our 2 helper functions. The first helper function is to calculate the percentage of A, C, G, and T given a DNA sequence as a string.
+11. The above shows the main code for writing a plugin. We will also use two helper functions. The first helper function is to calculate the percentage of A, C, G, and T given a DNA sequence as a string.
 
 ```python
 def nucleotide_percentage(dna_sequence):
@@ -197,7 +205,7 @@ def nucleotide_percentage(dna_sequence):
     }
 ```
 
-4. The second helper function is to create the chart. 
+12. The second helper function is to create the chart. 
 
 ```python
 def create_chart(data_percents):
@@ -227,8 +235,6 @@ def create_chart(data_percents):
     return img_str
 ```
 
-
-11. Remove all unused code. 
 11. The final step is to edit the Test.html file to only display the `CHART_IMAGE`
 
 ![testhtml](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop12.png)
