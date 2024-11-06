@@ -116,7 +116,7 @@ The last file is the `Test.html` file. This is the output result.
 
 First, we will add our two python libraries, pySBOL2 and matplotlib to the `requirements.txt` file. 
 
-![requirements](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop13.png)
+![requirements](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop16.png)
 
 Now, we can move on to the `app.py` file. We'll start from the top and work our way down. <br>
 1. Add our imports that we need. On top of the pySBOL2 and matplotlib we installed, we need to add some IO libraries as well for the bar chart.
@@ -255,4 +255,4 @@ Since we reloaded SynBioHub, we need to refresh back to the home page and re-log
 Go to the admin page of SynBioHub and go to plugins, enter in a name for the plugin and the url as `http://pluginVisualTest:5000/` into a new entry in the Rendering section.
 ![rendering](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop9.png)
 
-Go to submissions and view the page of the part we submitted to view the plugin. 
+Go to submissions, click on the collection, the component, and finally the sequence object on the left metadata panel and view the sequence page of the part we submitted to view the plugin. It should be located at the bottom.  
