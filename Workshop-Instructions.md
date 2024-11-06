@@ -92,7 +92,7 @@ Steps:
 
 
 Example code: 
-![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/WorkshopDemoAPI.jpg)
+![Python Notebook](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop15.png)
 
 # Part 3: Plugin Development
 
