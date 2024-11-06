@@ -96,7 +96,7 @@ Example code:
 
 # Part 3: Plugin Development
 
-A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using our template. For this example, the plugin will look at sequence parts and return a bar chart of the A, C, T, and G composition of the sequence.
+A lot of people want to develop plugins to personalize their SynBioHub. This section will detail how to develop a plugin using our template. For this example, the plugin will look at all sequence parts and return a bar chart of the A, C, T, and G composition of all the sequences. In this example, we will only use one sequence, but this code could be used on a component for example and return the total composition of multiple sequences.
 
 I will be using Visual Studio Code to edit the plugin, but any Python editor would work. [Download Visual Studio Code](https://code.visualstudio.com/download)
 
@@ -156,11 +156,8 @@ try:
         parts = PartShop('http://synbiohub:7777/public/test_collection')
         doc = Document()
         parts.pull(displayId, doc)
-        sequence_string = ""
-        for sequence in doc.sequences:
-            sequence_string = sequence.elements
-                    
-        data_percents = nucleotide_percentage(sequence_string)
+        
+        data_percents = cumulative_nucleotide_percentage(doc.sequences)
         img_str = create_chart(data_percents)
         result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
         # ~~~~~~~~~~~~~~~~~~~~~~~~~~ END SECTION ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -171,39 +168,33 @@ try:
 11. The above shows the main code for writing a plugin. We will also use two helper functions. The first helper function is to calculate the percentage of A, C, G, and T given a DNA sequence as a string.
 
 ```python
-def nucleotide_percentage(dna_sequence):
-    dna_sequence = dna_sequence.upper()
-    
-    valid_nucleotides = "ATCG"
-    filtered_sequence = [char for char in dna_sequence if char in valid_nucleotides]
-    
-    total_length = len(filtered_sequence)
-    
-    g_count = filtered_sequence.count('G')
-    c_count = filtered_sequence.count('C')
-    a_count = filtered_sequence.count('A')
-    t_count = filtered_sequence.count('T')
-    
-    # Avoid division by zero
-    if total_length == 0:
-        return {
-            'G': 0.0,
-            'C': 0.0,
-            'A': 0.0,
-            'T': 0.0
-        }
+def cumulative_nucleotide_percentage(sequences):
+    # Initialize totals for each nucleotide count
+    total_g = total_c = total_a = total_t = 0
+    total_length = 0
 
-    g_percentage = (g_count / total_length) * 100
-    c_percentage = (c_count / total_length) * 100
-    a_percentage = (a_count / total_length) * 100
-    t_percentage = (t_count / total_length) * 100
-    
-    return {
-        'G': g_percentage,
-        'C': c_percentage,
-        'A': a_percentage,
-        'T': t_percentage
-    }
+    # Accumulate nucleotide counts across all sequences
+    for sequence in sequences:
+        sequence_string = sequence.elements
+        filtered_sequence = [char for char in sequence_string.upper() if char in "ATCG"]
+        
+        # Update total counts and length
+        total_g += filtered_sequence.count('G')
+        total_c += filtered_sequence.count('C')
+        total_a += filtered_sequence.count('A')
+        total_t += filtered_sequence.count('T')
+        total_length += len(filtered_sequence)
+
+    # Calculate overall percentages if total_length is non-zero
+    if total_length > 0:
+        return {
+            'G': (total_g / total_length) * 100,
+            'C': (total_c / total_length) * 100,
+            'A': (total_a / total_length) * 100,
+            'T': (total_t / total_length) * 100
+        }
+    else:
+        return {'G': 0.0, 'C': 0.0, 'A': 0.0, 'T': 0.0}
 ```
 
 12. The second helper function is to create the chart. 
