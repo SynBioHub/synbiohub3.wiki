@@ -256,3 +256,5 @@ Go to the admin page of SynBioHub and go to plugins, enter in a name for the plu
 ![rendering](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop9.png)
 
 Go to submissions, click on the collection, the component, and finally the sequence object on the left metadata panel and view the sequence page of the part we submitted to view the plugin. It should be located at the bottom.  
+
+![plugin](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop17.png)
