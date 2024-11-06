@@ -100,7 +100,7 @@ A lot of people want to develop plugins to personalize their SynBioHub. This sec
 
 I will be using Visual Studio Code to edit the plugin, but any Python editor would work. [Download Visual Studio Code](https://code.visualstudio.com/download)
 
-Now, we need to add our plugin code to the same directory as before. Open a new Terminal for this. Navigate to the iwbdaworkshop directory.
+Now, we need to add our plugin code to the same directory as before. Open a new Terminal for this. Navigate to the `iwbdaworkshop` directory.
 
 Link to Github: [Plugin Template](https://github.com/SynBioHub/Plugin-Visual-Test) \
 `git clone https://github.com/SynBioHub/Plugin-Visual-Test.git` \
@@ -110,21 +110,15 @@ For the plugin, there are 3 distinct endpoints: status, evaluate, and run. Statu
 
 There are 4 files of note for the plugin. <br>
 The first is `app.py`. This will be where we edit most of our code. <br>
-The second is the Dockerfile. This contains the instructions for how to run the plugin as a Docker container. <br>
+The second is the Dockerfile. This contains the instructions for how to run the plugin as a Docker container. We will not edit this file.<br>
 The third is the `requirements.txt` file. This contains the Python libraries we need. <br>
 The last file is the `Test.html` file. This is the output result. 
 
-We'll edit the Dockerfile first. <br>
-We are missing a couple of python libraries, so we'll add the two install commands for pysbol2 and matplotlib. 
+First, we will add our two python libraries, pySBOL2 and matplotlib to the `requirements.txt` file. 
 
-![dockerfile](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop10.png)
+![requirements](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop13.png)
 
-Afterwards, we need to add the corresponding libraries to the `requirements.txt` file. 
-
-![requirements](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop11.png)
-
-Now, we can move on to the `app.py` file: <br>
-1. On the evaluate endpoint, change the accepted file types to only "Sequence".
+Now, we can move on to the `app.py` file. We'll start from the top and work our way down. <br>
 1. Add our imports that we need. On top of the pySBOL2 and matplotlib we installed, we need to add some IO libraries as well for the bar chart.
 
 ```python
@@ -134,7 +128,38 @@ import base64  # To encode the image in base64
 from io import BytesIO  # To handle in-memory bytes for image saving
 ```
 
-3. Write in our 2 helper functions. The first helper function is to calculate the percentage of A, C, G, and T given a DNA sequence as a string.
+2. On the `/status` endpoint, it just checks the plugin is running. We can leave it as it is.
+2. On the `/evaluate` endpoint, change the accepted file types to only "Sequence".
+
+![evaluate](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop14.png)
+
+Finally, we can edit the `/run` endpoint. Similar to what we did with the Python API section previously, we want to connect the plugin to SynBioHub to get the sequence.
+
+4. For the first section of this endpoint, before 
+5. First, we need to get the displayId from the part. This is located in the given URI. So, we can just split the URI string to get the displayId. 
+5. Next, we connect the PartShop to SynBioHub. Note, we use `synbiohub:7777` instead of `localhost:7777` because the Plugin and SynBioHub are on different Virtual machines. They are not on the same localhost.
+5. A new SBOL document is created, and the sequence element is pulled to the SBOL document. The actual sequence is extracted. 
+5. Using the first helper function, the percentages are calculated. 
+5. Using the second helper function, the percentages are converted into a bar chart.
+5. Finally, the bar chart is displayed in the output file. 
+
+```python
+url = url.replace("localhost:3333", "synbiohub:7777")
+displayId = url.split("/")[-2]
+parts = PartShop('http://synbiohub:7777/public/test_collection')
+doc = Document()
+parts.pull(displayId, doc)
+sequence_string = ""
+for sequence in doc.sequences:
+    sequence_string = sequence.elements
+             
+data_percents = nucleotide_percentage(sequence_string)
+img_str = create_chart(data_percents)
+result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
+```
+
+
+4. Write in our 2 helper functions. The first helper function is to calculate the percentage of A, C, G, and T given a DNA sequence as a string.
 
 ```python
 def nucleotide_percentage(dna_sequence):
@@ -202,29 +227,6 @@ def create_chart(data_percents):
     return img_str
 ```
 
-Finally, we can edit the `/run` endpoint. Similar to what we did with the Python API section previously, we want to connect the plugin to SynBioHub to get the sequence.
-
-5. First, we need to get the displayId from the part. This is located in the given URI. So, we can just split the URI string to get the displayId. 
-5. Next, we connect the PartShop to SynBioHub. Note, we use `synbiohub:7777` instead of `localhost:7777` because the Plugin and SynBioHub are on different Virtual machines. They are not on the same localhost.
-5. A new SBOL document is created, and the sequence element is pulled to the SBOL document. The actual sequence is extracted. 
-5. Using the first helper function, the percentages are calculated. 
-5. Using the second helper function, the percentages are converted into a bar chart.
-5. Finally, the bar chart is displayed in the output file. 
-
-```python
-url = url.replace("localhost:3333", "synbiohub:7777")
-displayId = url.split("/")[-2]
-parts = PartShop('http://synbiohub:7777/public/test_collection')
-doc = Document()
-parts.pull(displayId, doc)
-sequence_string = ""
-for sequence in doc.sequences:
-    sequence_string = sequence.elements
-             
-data_percents = nucleotide_percentage(sequence_string)
-img_str = create_chart(data_percents)
-result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
-```
 
 11. Remove all unused code. 
 11. The final step is to edit the Test.html file to only display the `CHART_IMAGE`
