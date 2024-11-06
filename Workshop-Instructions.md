@@ -256,5 +256,3 @@ Go to the admin page of SynBioHub and go to plugins, enter in a name for the plu
 ![rendering](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop9.png)
 
 Go to submissions and view the page of the part we submitted to view the plugin. 
-
-Take in component, go to sequence,visualize GC content or percent of A, G, C, T
