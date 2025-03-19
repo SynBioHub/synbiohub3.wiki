@@ -126,6 +126,7 @@ from sbol2 import *
 import matplotlib.pyplot as plt  # Import pyplot explicitly for plotting
 import base64  # To encode the image in base64
 from io import BytesIO  # To handle in-memory bytes for image saving
+import requests
 ```
 
 2. On the `/status` endpoint, it just checks the plugin is running. We can leave it as it is.
@@ -150,13 +151,12 @@ try:
         with open(filename, 'r') as htmlfile:
             result = htmlfile.read()
 
-        # put in the url, uri, and instance given by synbiohub
-        url = url.replace("localhost:3333", "synbiohub:7777")
-        displayId = url.split("/")[-2]
-        parts = PartShop('http://synbiohub:7777/public/test_collection')
         doc = Document()
-        parts.pull(displayId, doc)
         
+        response = requests.get(complete_sbol,headers={'X-authorization': '',
+                                             'Accept': 'text/plain'})
+        
+        doc.appendString(response.content, overwrite=True)
         data_percents = cumulative_nucleotide_percentage(doc.sequences)
         img_str = create_chart(data_percents)
         result = result.replace("CHART_IMAGE", f'<img src="data:image/png;base64,{img_str}" alt="Nucleotide Composition"/>')
