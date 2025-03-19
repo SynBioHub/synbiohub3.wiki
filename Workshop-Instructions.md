@@ -43,7 +43,8 @@ You can also change the primary color of your SynBioHub
 These technical details should be kept as the default unless you know you want to change them. 
 The Frontend URL is just the URL you’ll use to view.
 The Backend URL is the URL to access the API.
-The URI Prefix can be described as the location where our data is stored. Most of the time, we want to it to be the same as the frontend URL.
+The URI Prefix can be described as the location where our data is stored. Most of the time, we want to it to be the same as the frontend URL. In this case, since we're on a local instance, I will put it as `https://synbiohub.org` so that in the future, I can upload this data to the public instance.
+For the plugin local compose prefix, this is the location of this instance for plugins to talk to SynBioHub. This is only needed when we're running SynBioHub on Docker, which is the case here. 
 
 ![Some Technical Details](https://github.com/SynBioHub/synbiohub3/blob/main/images/workshop3.png)
 
