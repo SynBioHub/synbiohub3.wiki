@@ -151,11 +151,13 @@ try:
         # ~~~~~~~~~~~~ REPLACE THIS SECTION WITH OWN RUN CODE ~~~~~~~~~~~~~~~~~~~
         with open(filename, 'r') as htmlfile:
             result = htmlfile.read()
-
-        doc = Document()
         
-        response = requests.get(complete_sbol,headers={'X-authorization': '',
-                                             'Accept': 'text/plain'})
+        if token != 'null':
+            response = requests.get(url, headers={'Accept': 'text/plain', 'X-authorization': token })
+        else:
+            response = requests.get(url, headers={'Accept': 'text/plain' })
+        
+        doc = Document()
         
         doc.appendString(response.content, overwrite=True)
         data_percents = cumulative_nucleotide_percentage(doc.sequences)
