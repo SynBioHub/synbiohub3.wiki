@@ -1,3 +1,20 @@
+
+# Introduction for Participants (Read Before Starting)
+
+You will be asked to complete a series of tasks using the SynBioHub system. These tasks are designed to reflect common activities such as searching for biological parts, submitting data, and managing collections.
+
+You will complete tasks in both SynBioHub1 and SynBioHub2. You will be told before you start which order to use the systems.
+
+The goal of this study is to understand user experiences with the system and to evaluate how well it supports common tasks.
+
+After each task, you will be asked to fill out a table related to your experience.
+
+Please read each task carefully and complete them in the order presented. Try to complete each task independently. If you encounter difficulties, please attempt to resolve them on your own before requesting assistance.
+
+Each task includes a space where you can note anything that you found difficult or confusing. Please also record any assistance you received while completing the task.
+
+---
+
 # Task 0: SynBioHub Installation
 
 ## Prerequisites
