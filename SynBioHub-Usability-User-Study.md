@@ -19,6 +19,16 @@ If Git is not installed, download it from:
 
 https://git-scm.com/downloads
 
+- Check whether node is installed:
+
+```bash
+node -v
+```
+
+If node is not installed, download it from:
+
+https://nodejs.org/en/download
+
 ---
 
 ## Create Workshop Directory
