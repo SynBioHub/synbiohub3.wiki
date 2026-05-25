@@ -132,3 +132,14 @@ After upload completes:
 2. Click **Search Designs**
 
 You should now see the uploaded data.
+
+---
+
+# Task 1: Account Setup
+
+Create a new account, access the system, and update your profile. Complete the tasks below for both SynBioHub1 and SynBioHub2 in the order you were assigned.
+
+- Navigate to your local version of SynBioHub1:
+
+```text
+http://localhost:7777
