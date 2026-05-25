@@ -156,3 +156,74 @@ http://localhost:7777
 1. Repeat the above steps for SynBioHub2. The default address for SynBioHub2 is http://localhost:3333/. You will need to register a second, different account for SynBioHub2. 
 1. Complete the survey table for Task 1.
 
+Task 2: Discovery
+Explore collections and search for a biological part.
+ 
+
+1. Returning to SynBioHub1, navigate to the home page. Click on browse design collections
+1. Open the collection, iGEM Parts Registry, and view its contents
+1. Scroll through the list of members and take note of how many parts there are
+1. Type in “lock” into the search bar to filter the list of members of the collection
+1. Return to the home page
+1. Use the search feature to search for a biological part. Let’s search for “popS Receiver” 
+1. Apply at least one filter to the search results. Let’s apply a part type filter, bioPax:DnaRegion. On SynBioHub1, this is done through advanced search while SynBioHub2 allows you to filter items in the sidebar
+1. Review the results list 
+1. Repeat the above steps for SynBioHub2. 
+1. Once you have completed the above steps, please fill out the table for task 2
+ 
+Task 3: Visualize Content
+Explore and interpret visualization features for a biological part or design.
+ 
+
+1. From the results list from task 2 in SynBioHub1, locate the biological part/design “BBa_F2620”
+1. Open the part/design page
+1. Take note of the metadata of the part
+1. Examine the displayed structure, components, or relationships
+1. Minimize and reopen some of the tables. On SynBioHub2, you can move the tables around as well. 
+1. Click on the sequence object
+1. Return the main part page and scroll to the component Sequence Visualization. Compare this to the sequence on the previous page. 
+1. Check out the components table. Take note that the five parts in this table make up the entire BBa_F2620 Pops Receiver part. Click on the “BBa_R0040” part and take note of its visualization.
+1. Once you have completed the above steps, repeat the steps for SynBioHub2
+1. Please fill out the table for Task 3
+ 
+Task 4: Submission
+Create a new collection and submit a biological part.
+ 
+
+1. Return to the home page. Navigate to the submit panel for SynBioHub1
+1. Create a new collection
+1. Enter all required information for the collection. Ensure that the submit plugin is set to default.
+1. Upload the provided part/design file for SynBioHub1
+1. Submit the part to the collection
+1. Click on the submission you submitted to make sure it was properly submitted.
+1. Repeat the above steps for SynBioHub2
+1. Fill out the table for Task 4
+ 
+Task 5: Curation
+Locate your submitted part and update its information.
+ 
+1. Navigate to the home page of SynBioHub1
+1. Go to your submissions section. Click on the collection you created in the previous task
+1. Set the collection to show all objects. 
+1. Locate and open the RBS you submitted as part of Task 4. It is named “BBa_B0034”.
+1. Notice that even though you came from a private collection, this part is a public part. 
+1. Return to the collection page 
+1. Edit the mutable field “description”. Enter a description describing this task. 
+1. Save your changes 
+1. Repeat the above steps for SynBioHub2 
+1. Fill out the table for Task 5
+ 
+Task 6: Share Content
+Download, share, and make your collection publicly accessible.
+ 
+
+1. Locate and open the collection you submitted in Task 4 and opened in Task 5
+1. Locate the download options and download the collection in SBOL format
+1. Locate the sharing options and generate or copy a shareable link
+1. Add the second user you created as an owner of the collection
+1. Navigate back to the collection containing your part
+1. Locate the option to make the collection public
+1. Publish the collection as a new public collection
+1. Once you have completed the above steps, please repeat them for SynBioHub2
+1. Fill out the table for the last task, Task 6
+
