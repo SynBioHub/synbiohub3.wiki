@@ -155,7 +155,8 @@ Using the provided file:
 igem-to-upload-script.zip
 ```
 
-1. Unzip the file inside your workshop folder
+1. Open a new terminal
+2. Unzip the file inside your workshop folder
 2. Open the extracted folder
 3. Run:
 
