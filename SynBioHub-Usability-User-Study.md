@@ -2,14 +2,14 @@
 
 ## Prerequisites
 
-- Check whether Docker is installed.
-- If not, download Docker Desktop:
+Check whether Docker is installed.
+If not, download Docker Desktop:
 
   - Mac: https://docs.docker.com/desktop/install/mac-install/
   - Windows: https://docs.docker.com/desktop/install/windows-install/
   - Linux: https://docs.docker.com/desktop/install/linux/
 
-- Check whether Git is installed:
+Check whether Git is installed:
 
 ```bash
 git -v
@@ -19,7 +19,7 @@ If Git is not installed, download it from:
 
 https://git-scm.com/downloads
 
-- Check whether node is installed:
+Check whether node is installed:
 
 ```bash
 node -v
