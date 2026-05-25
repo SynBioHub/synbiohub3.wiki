@@ -143,3 +143,16 @@ Create a new account, access the system, and update your profile. Complete the t
 
 ```text
 http://localhost:7777
+
+Locate the option to register a new account in the top right of the screen.
+Fill out all required boxes with relevant information
+Complete the registration process. If this is for SynBioHub2, make a user separate from the first account. 
+Log out of the system
+Log back in using your credentials you used to create the account
+Navigate to your profile page in the top right
+Update your affiliation
+Save your changes
+Repeat the above steps for SynBioHub2. The default address for SynBioHub2 is http://localhost:3333/. You will need to register a second, different account for SynBioHub2. 
+Complete the survey table for Task 1.
+***
+
