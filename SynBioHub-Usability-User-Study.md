@@ -156,7 +156,9 @@ http://localhost:7777
 1. Repeat the above steps for SynBioHub2. The default address for SynBioHub2 is http://localhost:3333/. You will need to register a second, different account for SynBioHub2. 
 1. Complete the survey table for Task 1.
 
-Task 2: Discovery
+---
+
+# Task 2: Discovery
 Explore collections and search for a biological part.
  
 
@@ -170,8 +172,10 @@ Explore collections and search for a biological part.
 1. Review the results list 
 1. Repeat the above steps for SynBioHub2. 
 1. Once you have completed the above steps, please fill out the table for task 2
+
+---
  
-Task 3: Visualize Content
+# Task 3: Visualize Content
 Explore and interpret visualization features for a biological part or design.
  
 
@@ -185,8 +189,10 @@ Explore and interpret visualization features for a biological part or design.
 1. Check out the components table. Take note that the five parts in this table make up the entire BBa_F2620 Pops Receiver part. Click on the “BBa_R0040” part and take note of its visualization.
 1. Once you have completed the above steps, repeat the steps for SynBioHub2
 1. Please fill out the table for Task 3
+
+---
  
-Task 4: Submission
+# Task 4: Submission
 Create a new collection and submit a biological part.
  
 
@@ -198,8 +204,10 @@ Create a new collection and submit a biological part.
 1. Click on the submission you submitted to make sure it was properly submitted.
 1. Repeat the above steps for SynBioHub2
 1. Fill out the table for Task 4
+
+---
  
-Task 5: Curation
+# Task 5: Curation
 Locate your submitted part and update its information.
  
 1. Navigate to the home page of SynBioHub1
@@ -212,8 +220,10 @@ Locate your submitted part and update its information.
 1. Save your changes 
 1. Repeat the above steps for SynBioHub2 
 1. Fill out the table for Task 5
+
+---
  
-Task 6: Share Content
+# Task 6: Share Content
 Download, share, and make your collection publicly accessible.
  
 
