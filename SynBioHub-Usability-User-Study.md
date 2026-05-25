@@ -1,0 +1,124 @@
+# Task 0: SynBioHub Installation
+
+## Prerequisites
+
+- Check whether Docker is installed.
+- If not, download Docker Desktop:
+
+  - Mac: https://docs.docker.com/desktop/install/mac-install/
+  - Windows: https://docs.docker.com/desktop/install/windows-install/
+  - Linux: https://docs.docker.com/desktop/install/linux/
+
+- Check whether Git is installed:
+
+```bash
+git -v
+```
+
+If Git is not installed, download it from:
+
+https://git-scm.com/downloads
+
+---
+
+## Create Workshop Directory
+
+Open a Terminal / Command Prompt and create a new folder:
+
+```bash
+mkdir SynBioHubWorkshop
+cd SynBioHubWorkshop
+```
+
+---
+
+## Clone and Start SynBioHub
+
+Run the following commands:
+
+```bash
+git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker
+
+docker compose -f ./synbiohub2-docker/docker-compose.yml up
+```
+
+You should see the SynBioHub Docker process running inside Docker Desktop.
+
+---
+
+## Initial Setup
+
+Open a browser and go to:
+
+```text
+http://localhost:3333
+```
+
+You should see the setup page.
+
+### Part 1 — Instance Information
+
+Enter:
+
+**Instance Name**
+
+```text
+SynBioHub Workshop
+```
+
+Other settings such as color can be customized optionally.
+
+---
+
+### Part 2 — Technical Details
+
+1. Click **Show Advanced Options**
+2. Enable advanced options
+3. Change URI Prefix to:
+
+```text
+https://synbiohub.org
+```
+
+This enables data uploads.
+
+---
+
+### Part 3 — Admin Account
+
+Fill in all required fields to create the initial administrator account.
+
+Click:
+
+**Create My SynBioHub**
+
+---
+
+## Upload Data
+
+Using the provided file:
+
+```text
+igem-to-upload-script.zip
+```
+
+1. Unzip the file inside your workshop folder
+2. Open the extracted folder
+3. Run:
+
+```bash
+node upload.js
+```
+
+You should see output showing files being read and uploaded into SynBioHub.
+
+---
+
+## Verify Upload
+
+After upload completes:
+
+1. Go to the SynBioHub home page
+2. Click **Search Designs**
+
+You should now see the uploaded data.
