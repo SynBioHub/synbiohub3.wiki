@@ -143,6 +143,7 @@ Create a new account, access the system, and update your profile. Complete the t
 
 ```text
 http://localhost:7777
+```
 
 Locate the option to register a new account in the top right of the screen.
 Fill out all required boxes with relevant information
