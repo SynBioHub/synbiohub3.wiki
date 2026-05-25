@@ -2,7 +2,32 @@
 
 ## Prerequisites
 
-Check whether Docker is installed.
+Open a command prompt/terminal. Opening the terminal depends on your operating system: on Windows, press 
+
+```
+Win + R
+and search wt or cmd
+```
+
+on macOS, press 
+
+```
+Cmd + Space
+```
+and search for "Terminal" 
+
+and on Linux, press 
+
+```
+Ctrl + Alt + T
+```
+
+Check whether Docker is installed. Type the following into the terminal.
+
+```bash
+docker --version
+```
+
 If not, download Docker Desktop:
 
   - Mac: https://docs.docker.com/desktop/install/mac-install/
@@ -33,9 +58,10 @@ https://nodejs.org/en/download
 
 ## Create Workshop Directory
 
-Open a Terminal / Command Prompt and create a new folder:
+In a Terminal / Command Prompt, navigate to your working folder and create a new folder for this user study:
 
 ```bash
+cd "your folder name"
 mkdir SynBioHubWorkshop
 cd SynBioHubWorkshop
 ```
@@ -44,7 +70,7 @@ cd SynBioHubWorkshop
 
 ## Clone and Start SynBioHub
 
-Run the following commands:
+You should now be in the SynBioHubWorkshop folder. Run the following commands:
 
 ```bash
 git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker
@@ -83,7 +109,7 @@ Other settings such as color can be customized optionally.
 ### Part 2 — Technical Details
 
 1. Click **Show Advanced Options**
-2. Enable advanced options
+2. Click ok to Enable advanced options
 3. Change URI Prefix to:
 
 ```text
@@ -139,12 +165,7 @@ You should now see the uploaded data.
 
 Create a new account, access the system, and update your profile. Complete the tasks below for both SynBioHub1 and SynBioHub2 in the order you were assigned.
 
-- Navigate to your local version of SynBioHub1:
-
-```text
-http://localhost:7777
-```
-
+1. Navigate to your local version of SynBioHub1: http://localhost:7777
 1. Locate the option to register a new account in the top right of the screen.
 1. Fill out all required boxes with relevant information
 1. Complete the registration process. If this is for SynBioHub2, make a user separate from the first account. 
