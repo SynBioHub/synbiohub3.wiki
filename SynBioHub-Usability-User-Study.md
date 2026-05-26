@@ -257,6 +257,7 @@ Create a new collection and submit a biological part.
 1. Create a new collection
 1. Enter all required information for the collection. Ensure that the submit plugin is set to default.
 1. Upload the provided part/design file for SynBioHub1
+Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3/blob/main/images/GeneticToggleSwitchDemo.xml)
 1. Submit the part to the collection
 1. Click on the submission you submitted to make sure it was properly submitted.
 1. Repeat the above steps for SynBioHub2
