@@ -95,7 +95,11 @@ git clone -b snapshot https://github.com/synbiohub/synbiohub2-docker
 docker compose -f ./synbiohub2-docker/docker-compose.yml up
 ```
 
+![userstudy1](https://github.com/SynBioHub/synbiohub3/blob/main/images/UserStudy1.png)
+
 You should see the SynBioHub Docker process running inside Docker Desktop.
+
+![userstudy2](https://github.com/SynBioHub/synbiohub3/blob/main/images/UserStudy2.png)
 
 ---
 
@@ -121,6 +125,8 @@ SynBioHub Workshop
 
 Other settings such as color can be customized optionally.
 
+![userstudy3](https://github.com/SynBioHub/synbiohub3/blob/main/images/UserStudy3.png)
+
 ---
 
 ### Part 2 — Technical Details
@@ -135,11 +141,15 @@ https://synbiohub.org
 
 This enables data uploads.
 
+![userstudy4](https://github.com/SynBioHub/synbiohub3/blob/main/images/UserStudy4.png)
+
 ---
 
 ### Part 3 — Admin Account
 
 Fill in all required fields to create the initial administrator account.
+
+![userstudy5](https://github.com/SynBioHub/synbiohub3/blob/main/images/UserStudy5.png)
 
 Click:
 
