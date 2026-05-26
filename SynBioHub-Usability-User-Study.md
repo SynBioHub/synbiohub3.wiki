@@ -184,6 +184,8 @@ npm install request
 
 You should see output showing files being read and uploaded into SynBioHub.
 
+![userstudy6](https://github.com/SynBioHub/synbiohub3/blob/main/images/UserStudy6.png)
+
 ---
 
 ## Verify Upload
