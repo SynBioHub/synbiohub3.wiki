@@ -152,7 +152,7 @@ Click:
 Using the provided file:
 
 ```text
-igem-to-upload-script.zip
+igem-to-upload-script-small.zip
 ```
 
 1. Open a new terminal
