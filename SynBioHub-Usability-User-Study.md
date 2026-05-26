@@ -165,7 +165,7 @@ Using the provided file:
 igem-to-upload-script-small.zip
 ```
 
-[Download Zip](https://github.com/SynBioHub/synbiohub3/blob/main/images/igem-to-sbol-script-small.zip)
+[Download Zip](https://drive.google.com/file/d/15gP4wpkt6xNHjXOlUTfCpTZZ5oIOeHdl/view?usp=sharing)
 
 1. Open a new terminal
 2. Unzip the file inside your workshop folder
