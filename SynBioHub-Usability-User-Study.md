@@ -176,6 +176,12 @@ igem-to-upload-script-small.zip
 node upload.js
 ```
 
+You may get an error that "cannot find module 'request'". Run:
+
+```
+npm install request
+```
+
 You should see output showing files being read and uploaded into SynBioHub.
 
 ---
