@@ -5,3 +5,5 @@
 ### Backend Info
 
 ### [Workshop](https://github.com/SynBioHub/synbiohub3/wiki/Workshop-Instructions)
+
+### [User Study](https://github.com/SynBioHub/synbiohub3/wiki/Workshop-Instructions)
