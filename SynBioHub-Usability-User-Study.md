@@ -1,5 +1,25 @@
 
-# Introduction for Participants (Read Before Starting)
+# Study Instructions
+
+Thank you for your interest in participating in this study. Please follow the steps below:
+
+## Step 1: Get your Participant ID from an administrator. 
+
+## Step 2: Complete the Screening Form
+Begin by completing the screening questionnaire to determine your eligibility for the study. [Screening Form](https://forms.gle/cTfQNaL7pYNb72eu7) 
+
+## Step 3: Review and Sign the Consent Form
+If you meet the eligibility requirements, the researcher will provide you with a paper copy of the informed consent form. Please read the form carefully and sign it if you agree to participate.
+
+## Step 4: Complete the Starter Questions
+After signing the consent form, complete the starter questions. [Starter Questions](https://forms.gle/q23ByytbadjNA4Rz6) 
+
+## Step 5: Begin the Study
+Once you have completed the starter questions, you may proceed to the study tasks.
+
+Thank you for your participation.
+
+# Introduction for Participants for the Study (Read Before Starting)
 
 You will be asked to complete a series of tasks using the SynBioHub system. These tasks are designed to reflect common activities such as searching for biological parts, submitting data, and managing collections.
 
