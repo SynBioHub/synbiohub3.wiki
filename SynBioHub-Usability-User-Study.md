@@ -203,7 +203,7 @@ Thank you for your participation.
 
 You will be asked to complete a series of tasks using the SynBioHub system. These tasks are designed to reflect common activities such as searching for biological parts, submitting data, and managing collections.
 
-You will complete tasks in both SynBioHub1 and SynBioHub2. You will be told before you start which order to use the systems.
+You will complete tasks in both SynBioHub1 and SynBioHub2. You will be told before you start which order to use the systems. 
 
 The goal of this study is to understand user experiences with the system and to evaluate how well it supports common tasks.
 
@@ -219,15 +219,15 @@ Each task includes a space where you can note anything that you found difficult 
 
 Create a new account, access the system, and update your profile. Complete the tasks below for both SynBioHub1 and SynBioHub2 in the order you were assigned.
 
-1. Navigate to your local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333 as assigned. 
+1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned. 
 1. Locate the option to register a new account in the top right of the screen.
 1. Fill out all required boxes with relevant information
-1. Complete the registration process. If this is your second time you're doing this task, make a user separate from the first account. 
-1. Log out of the system
-1. Log back in using your credentials you used to create the account
-1. Navigate to your profile page in the top right
-1. Update your affiliation
-1. Save your changes
+1. Complete the registration process. If this is your second time completing this task, create a user separate from the first account. 
+1. Log out of the system.
+1. Log back in using your credentials you used to create the account.
+1. Navigate to your profile page in the top right.
+1. Update your affiliation.
+1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. You will need to register a second, different account for the second SynBioHub. 
 1. Complete the survey table for Task 1.
 
@@ -236,16 +236,17 @@ Create a new account, access the system, and update your profile. Complete the t
 # Task 2: Discovery
 Explore collections and search for a biological part.
  
-
-1. Returning to SynBioHub1, navigate to the home page. Click on browse design collections
-1. Open the collection, iGEM Parts Registry, and view its contents
-1. Scroll through the list of members and take note of how many parts there are
-1. Type in “lock” into the search bar to filter the list of members of the collection
-1. Return to the home page
-1. Use the search feature to search for a biological part. Let’s search for “popS Receiver” 
-1. Apply at least one filter to the search results. Let’s apply a part type filter, bioPax:DnaRegion. On SynBioHub1, this is done through advanced search while SynBioHub2 allows you to filter items in the sidebar
-1. Review the results list 
-1. Repeat the above steps for SynBioHub2. 
+1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Navigate to the home page. Click on browse design collections.
+1. Open the collection, iGEM Parts Registry, and view its contents.
+1. Change the filter to "Show All Objects". 
+1. Type in “popS Receiver” into the search bar to filter the list of members of the collection.
+1. Return to the home page.
+1. Click search designs. 
+1. Use the search feature to search for a biological part. In the search bar, type “LacI”.
+1. Apply at least one filter to the search results. Let’s apply a part role filter, so:promoter. On SynBioHub1, this is done through advanced search while SynBioHub2 allows you to filter items in the sidebar.
+1. Review the results list.
+1. Repeat the above steps for the other version of SynBioHub. 
 1. Once you have completed the above steps, please fill out the table for task 2
 
 ---
@@ -253,10 +254,10 @@ Explore collections and search for a biological part.
 # Task 3: Visualize Content
 Explore and interpret visualization features for a biological part or design.
  
-
+1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
 1. From the results list from task 2 in SynBioHub1, locate the biological part/design “BBa_F2620”
 1. Open the part/design page
-1. Take note of the metadata of the part
+1. Examine the metadata of the part
 1. Examine the displayed structure, components, or relationships
 1. Minimize and reopen some of the tables. On SynBioHub2, you can move the tables around as well. 
 1. Click on the sequence object
@@ -270,10 +271,10 @@ Explore and interpret visualization features for a biological part or design.
 # Task 4: Submission
 Create a new collection and submit a biological part.
  
-
-1. Return to the home page. Navigate to the submit panel for SynBioHub1
-1. Create a new collection
-1. Enter all required information for the collection. Ensure that the submit plugin is set to default.
+1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Return to the home page. 
+1. Navigate to the submit panel for SynBioHub1.
+1. Enter all required information for a new collection. Ensure that the submit plugin is set to default.
 1. Upload the provided part/design file for SynBioHub1
 Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3/blob/main/images/GeneticToggleSwitchDemo.xml)
 1. Submit the part to the collection
@@ -285,8 +286,9 @@ Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3
  
 # Task 5: Curation
 Locate your submitted part and update its information.
- 
-1. Navigate to the home page of SynBioHub1
+
+1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Navigate to the home page.
 1. Go to your submissions section. Click on the collection you created in the previous task
 1. Set the collection to show all objects. 
 1. Locate and open the RBS you submitted as part of Task 4. It is named “BBa_B0034”.
@@ -302,7 +304,7 @@ Locate your submitted part and update its information.
 # Task 6: Share Content
 Download, share, and make your collection publicly accessible.
  
-
+1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
 1. Locate and open the collection you submitted in Task 4 and opened in Task 5
 1. Locate the download options and download the collection in SBOL format
 1. Locate the sharing options and generate or copy a shareable link
