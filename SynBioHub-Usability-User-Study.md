@@ -1,40 +1,3 @@
-
-# Task 0: Study Instructions
-
-Thank you for your interest in participating in this study. Please follow the steps below:
-
-## Step 1: Get your Participant ID from an administrator. 
-
-## Step 2: Complete the Screening Form
-Begin by completing the screening questionnaire to determine your eligibility for the study. [Screening Form](https://forms.gle/cTfQNaL7pYNb72eu7) 
-
-## Step 3: Review and Sign the Consent Form
-If you meet the eligibility requirements, the researcher will provide you with a paper copy of the informed consent form. Please read the form carefully and sign it if you agree to participate.
-
-## Step 4: Complete the Starter Questions
-After signing the consent form, complete the starter questions. [Starter Questions](https://forms.gle/q23ByytbadjNA4Rz6) 
-
-## Step 5: Begin the Study
-Once you have completed the starter questions, you may proceed to the study tasks.
-
-Thank you for your participation.
-
-# Introduction for Participants for the Study (Read Before Starting)
-
-You will be asked to complete a series of tasks using the SynBioHub system. These tasks are designed to reflect common activities such as searching for biological parts, submitting data, and managing collections.
-
-You will complete tasks in both SynBioHub1 and SynBioHub2. You will be told before you start which order to use the systems.
-
-The goal of this study is to understand user experiences with the system and to evaluate how well it supports common tasks.
-
-After each task, you will be asked to fill out a table related to your experience.
-
-Please read each task carefully and complete them in the order presented. Try to complete each task independently. If you encounter difficulties, please attempt to resolve them on your own before requesting assistance.
-
-Each task includes a space where you can note anything that you found difficult or confusing. Please also record any assistance you received while completing the task.
-
----
-
 # SynBioHub Installation
 
 ## Prerequisites
@@ -219,6 +182,42 @@ After upload completes:
 2. Click **Search Designs**
 
 You should now see the uploaded data.
+
+---
+
+# Task 0: Study Instructions
+
+Thank you for your interest in participating in this study. Please follow the steps below:
+
+## Step 1: Get your Participant ID from an administrator. 
+
+## Step 2: Complete the Screening Form
+Begin by completing the screening questionnaire to determine your eligibility for the study. [Screening Form](https://forms.gle/cTfQNaL7pYNb72eu7) 
+
+## Step 3: Review and Sign the Consent Form
+If you meet the eligibility requirements, the researcher will provide you with a paper copy of the informed consent form. Please read the form carefully and sign it if you agree to participate.
+
+## Step 4: Complete the Starter Questions
+After signing the consent form, complete the starter questions. [Starter Questions](https://forms.gle/q23ByytbadjNA4Rz6) 
+
+## Step 5: Begin the Study
+Once you have completed the starter questions, you may proceed to the study tasks.
+
+Thank you for your participation.
+
+# Introduction for Participants for the Study (Read Before Starting)
+
+You will be asked to complete a series of tasks using the SynBioHub system. These tasks are designed to reflect common activities such as searching for biological parts, submitting data, and managing collections.
+
+You will complete tasks in both SynBioHub1 and SynBioHub2. You will be told before you start which order to use the systems.
+
+The goal of this study is to understand user experiences with the system and to evaluate how well it supports common tasks.
+
+After each task, you will be asked to fill out a table related to your experience.
+
+Please read each task carefully and complete them in the order presented. Try to complete each task independently. If you encounter difficulties, please attempt to resolve them on your own before requesting assistance.
+
+Each task includes a space where you can note anything that you found difficult or confusing. Please also record any assistance you received while completing the task.
 
 ---
 
