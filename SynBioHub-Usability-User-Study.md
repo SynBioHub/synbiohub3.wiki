@@ -186,14 +186,14 @@ Thank you for your interest in participating in this study. Please follow the st
 ## Step 1: Get your Participant ID from an administrator. 
 
 ## Step 2: Complete the Screening Form
-Begin by completing the screening questionnaire to determine your eligibility for the study.
+Begin by completing the screening questionnaire to determine your eligibility for the study. Use ctrl+click on the link to open in a new tab. 
 <a href="https://forms.gle/cTfQNaL7pYNb72eu7" target="_blank" rel="noopener noreferrer">Screening Form</a>
 
 ## Step 3: Review and Sign the Consent Form
 If you meet the eligibility requirements, the researcher will provide you with a paper copy of the informed consent form. Please read the form carefully and sign it if you agree to participate.
 
 ## Step 4: Complete the Starter Questions
-After signing the consent form, complete the starter questions. [Starter Questions](https://forms.gle/q23ByytbadjNA4Rz6) 
+After signing the consent form, complete the starter questions. Use ctrl+click on the link to open in a new tab. [Starter Questions](https://forms.gle/q23ByytbadjNA4Rz6) 
 
 ## Step 5: Begin the Study
 Once you have completed the starter questions, you may proceed to the study tasks.
