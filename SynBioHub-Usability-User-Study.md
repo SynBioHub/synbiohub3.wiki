@@ -217,7 +217,6 @@ Each task includes a space where you can note anything that you found difficult 
 ---
 
 # Task 1: Account Setup
-
 Create a new account, access the system, and update your profile. Complete the tasks below for both SynBioHub1 and SynBioHub2 in the order you were assigned.
 
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned. 
@@ -276,8 +275,8 @@ Create a new collection and submit a biological part.
  
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
 1. Return to the home page. 
-1. Navigate to the submit panel for SynBioHub1.
-1. Enter all required information for a new collection. Ensure that the submit plugin is set to default.
+1. Navigate to the submit panel.
+1. Enter all required information for a new collection. Each time you do this, you need to create a unique new collection. 
 1. Upload the provided part/design file for SynBioHub1
 Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3/blob/main/images/GeneticToggleSwitchDemo.xml)
 1. Submit the part to the collection.
@@ -296,9 +295,9 @@ Locate your submitted part and update its information.
 1. Set the collection to show all objects. 
 1. Locate and open the RBS you submitted as part of Task 4. It is named “BBa_B0034”.
 1. Notice that even though you came from a private collection, this part is a public part. 
-1. Return to the collection page 
+1. Return to the collection page.
 1. Edit the mutable field “description”. Enter a description describing this task. 
-1. Save your changes .
+1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. 
 1. Complete the survey table and accompanying questions for Task 5. 
 
