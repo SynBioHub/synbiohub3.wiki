@@ -144,13 +144,6 @@ Click:
 
 ## Upload Data
 
-Using the provided file:
-
-```text
-igem-to-upload-script-small.zip
-```
-
-
 1. Download the [zip file](https://drive.google.com/file/d/15gP4wpkt6xNHjXOlUTfCpTZZ5oIOeHdl/view?usp=sharing). 
 1. Unzip the file inside your workshop folder
 1. Open a new terminal. 
