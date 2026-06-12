@@ -147,10 +147,10 @@ Click:
 1. Download the [zip file](https://drive.google.com/file/d/15gP4wpkt6xNHjXOlUTfCpTZZ5oIOeHdl/view?usp=sharing). 
 1. Unzip the file inside your workshop folder
 1. Open a new terminal. 
-1. Execute the command below:
+1. Execute the commands below:
 
 ```bash
-cd SynBioHubWorkshop/igem-data
+cd SynBioHubWorkshop/igem_parts
 node upload.js
 ```
 
@@ -186,7 +186,8 @@ Thank you for your interest in participating in this study. Please follow the st
 ## Step 1: Get your Participant ID from an administrator. 
 
 ## Step 2: Complete the Screening Form
-Begin by completing the screening questionnaire to determine your eligibility for the study. [Screening Form](https://forms.gle/cTfQNaL7pYNb72eu7) 
+Begin by completing the screening questionnaire to determine your eligibility for the study.
+<a href="https://forms.gle/cTfQNaL7pYNb72eu7" target="_blank" rel="noopener noreferrer">Screening Form</a>
 
 ## Step 3: Review and Sign the Consent Form
 If you meet the eligibility requirements, the researcher will provide you with a paper copy of the informed consent form. Please read the form carefully and sign it if you agree to participate.
