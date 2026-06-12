@@ -280,9 +280,9 @@ Create a new collection and submit a biological part.
 1. Enter all required information for a new collection. Ensure that the submit plugin is set to default.
 1. Upload the provided part/design file for SynBioHub1
 Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3/blob/main/images/GeneticToggleSwitchDemo.xml)
-1. Submit the part to the collection
+1. Submit the part to the collection.
 1. Click on the submission you submitted to make sure it was properly submitted.
-1. Repeat the above steps for SynBioHub2
+1. Repeat the above steps for the other versions of SynBioHub.
 1. Complete the survey table and accompanying questions for Task 4. 
 
 ---
@@ -298,8 +298,8 @@ Locate your submitted part and update its information.
 1. Notice that even though you came from a private collection, this part is a public part. 
 1. Return to the collection page 
 1. Edit the mutable field “description”. Enter a description describing this task. 
-1. Save your changes 
-1. Repeat the above steps for SynBioHub2 
+1. Save your changes .
+1. Repeat the above steps for the other version of SynBioHub. 
 1. Complete the survey table and accompanying questions for Task 5. 
 
 ---
@@ -308,13 +308,13 @@ Locate your submitted part and update its information.
 Download, share, and make your collection publicly accessible.
  
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
-1. Locate and open the collection you submitted in Task 4 and opened in Task 5
-1. Locate the download options and download the collection in SBOL format
-1. Locate the sharing options and generate or copy a shareable link
-1. Add the second user you created as an owner of the collection
-1. Navigate back to the collection containing your part
-1. Locate the option to make the collection public
-1. Publish the collection as a new public collection
-1. Once you have completed the above steps, please repeat them for SynBioHub2
+1. Locate and open the collection you submitted in Task 4 and opened in Task 5.
+1. Locate the download options and download the collection in SBOL format.
+1. Locate the sharing options and generate or copy a shareable link.
+1. Add the second user you created as an owner of the collection.
+1. Navigate back to the collection containing your part.
+1. Locate the option to make the collection public.
+1. Publish the collection as a new public collection.
+1. Once you have completed the above steps, please repeat them for the other version of SynBioHub.
 1. Complete the survey table and accompanying questions for Task 6. 
 
