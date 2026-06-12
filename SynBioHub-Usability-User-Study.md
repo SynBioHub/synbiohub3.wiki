@@ -153,10 +153,11 @@ igem-to-upload-script-small.zip
 
 1. Download the [zip file](https://drive.google.com/file/d/15gP4wpkt6xNHjXOlUTfCpTZZ5oIOeHdl/view?usp=sharing). 
 1. Unzip the file inside your workshop folder
-1. Open a new terminal. Cd into the extracted folder. 
-3. Run:
+1. Open a new terminal. 
+1. Execute the command below:
 
 ```bash
+cd SynBioHubWorkshop/igem-data
 node upload.js
 ```
 
