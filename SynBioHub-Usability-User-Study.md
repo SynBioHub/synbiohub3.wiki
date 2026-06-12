@@ -1,5 +1,5 @@
 
-# Study Instructions
+# Task 0: Study Instructions
 
 Thank you for your interest in participating in this study. Please follow the steps below:
 
@@ -35,7 +35,7 @@ Each task includes a space where you can note anything that you found difficult 
 
 ---
 
-# Task 0: SynBioHub Installation
+# SynBioHub Installation
 
 ## Prerequisites
 
@@ -70,6 +70,8 @@ If not, download Docker Desktop:
   - Mac: https://docs.docker.com/desktop/install/mac-install/
   - Windows: https://docs.docker.com/desktop/install/windows-install/
   - Linux: https://docs.docker.com/desktop/install/linux/
+
+After downloading Docker Desktop, open the application.
 
 Check whether Git is installed:
 
@@ -185,11 +187,10 @@ Using the provided file:
 igem-to-upload-script-small.zip
 ```
 
-[Download Zip](https://drive.google.com/file/d/15gP4wpkt6xNHjXOlUTfCpTZZ5oIOeHdl/view?usp=sharing)
 
-1. Open a new terminal
-2. Unzip the file inside your workshop folder
-2. Open the extracted folder
+1. Download the [zip file](https://drive.google.com/file/d/15gP4wpkt6xNHjXOlUTfCpTZZ5oIOeHdl/view?usp=sharing). 
+1. Unzip the file inside your workshop folder
+1. Open a new terminal. Cd into the extracted folder. 
 3. Run:
 
 ```bash
@@ -202,6 +203,8 @@ You may get an error that "cannot find module 'request'". Run:
 npm install request
 ```
 
+If you have other errors, please install those packages as well. If you continue to experience errors, please let someone know. 
+
 You should see output showing files being read and uploaded into SynBioHub.
 
 ![userstudy6](https://github.com/SynBioHub/synbiohub3/blob/main/images/UserStudy6.png)
@@ -212,7 +215,7 @@ You should see output showing files being read and uploaded into SynBioHub.
 
 After upload completes:
 
-1. Go to the SynBioHub home page
+1. Go to the SynBioHub home page at http://localhost:3333. 
 2. Click **Search Designs**
 
 You should now see the uploaded data.
@@ -223,16 +226,16 @@ You should now see the uploaded data.
 
 Create a new account, access the system, and update your profile. Complete the tasks below for both SynBioHub1 and SynBioHub2 in the order you were assigned.
 
-1. Navigate to your local version of SynBioHub1: http://localhost:7777
+1. Navigate to your local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333 as assigned. 
 1. Locate the option to register a new account in the top right of the screen.
 1. Fill out all required boxes with relevant information
-1. Complete the registration process. If this is for SynBioHub2, make a user separate from the first account. 
+1. Complete the registration process. If this is your second time you're doing this task, make a user separate from the first account. 
 1. Log out of the system
 1. Log back in using your credentials you used to create the account
 1. Navigate to your profile page in the top right
 1. Update your affiliation
 1. Save your changes
-1. Repeat the above steps for SynBioHub2. The default address for SynBioHub2 is http://localhost:3333/. You will need to register a second, different account for SynBioHub2. 
+1. Repeat the above steps for the other version of SynBioHub. You will need to register a second, different account for the second SynBioHub. 
 1. Complete the survey table for Task 1.
 
 ---
