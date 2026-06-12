@@ -229,7 +229,7 @@ Create a new account, access the system, and update your profile. Complete the t
 1. Update your affiliation.
 1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. You will need to register a second, different account for the second SynBioHub. 
-1. Complete the survey table and accompanying questions for Task 1. 
+1. Complete the survey table and accompanying questions for Task 1. [Task 1 Survey Form](https://forms.gle/AdoeS23uSiBhaKMq7)
 
 ---
 
@@ -247,7 +247,7 @@ Explore collections and search for a biological part.
 1. Apply at least one filter to the search results. Let’s apply a part role filter, so:promoter. You should see 6 results. On SynBioHub1, this is done through advanced search while SynBioHub2 allows you to filter items in the sidebar.
 1. Review the results list.
 1. Repeat the above steps for the other version of SynBioHub. 
-1. Complete the survey table and accompanying questions for Task 2. 
+1. Complete the survey table and accompanying questions for Task 2. [Task 2 Survey Form](https://forms.gle/dGYXnARNkFtixcku7)
 
 ---
  
@@ -266,7 +266,7 @@ Explore and interpret visualization features for a biological part or design.
 1. Click on the luxR part inside the Sequence Visualization. Afterwards, return to the previous page.
 1. Check out the components table. Take note that the five parts in this table make up the entire BBa_F2620 Pops Receiver part. Click on the “BBa_R0040” part and take note of its visualization.
 1. Once you have completed the above steps, repeat the steps for the other version of SynBioHub
-1. Complete the survey table and accompanying questions for Task 3. 
+1. Complete the survey table and accompanying questions for Task 3. [Task 3 Survey Form](https://forms.gle/Gxz1JjAy3nF7YQqW6)
 
 ---
  
@@ -282,7 +282,7 @@ Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3
 1. Submit the part to the collection.
 1. Click on the submission you submitted to make sure it was properly submitted.
 1. Repeat the above steps for the other versions of SynBioHub.
-1. Complete the survey table and accompanying questions for Task 4. 
+1. Complete the survey table and accompanying questions for Task 4. [Task 4 Survey Form](https://forms.gle/RGaWKDPoYf6W3szt5)
 
 ---
  
@@ -299,7 +299,7 @@ Locate your submitted part and update its information.
 1. Edit the mutable field “description”. Enter a description describing this task. 
 1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. 
-1. Complete the survey table and accompanying questions for Task 5. 
+1. Complete the survey table and accompanying questions for Task 5. [Task 5 Survey Form](https://forms.gle/N8aLreJTbMXoa8w77)
 
 ---
  
@@ -315,5 +315,5 @@ Download, share, and make your collection publicly accessible.
 1. Locate the option to make the collection public.
 1. Publish the collection as a new public collection.
 1. Once you have completed the above steps, please repeat them for the other version of SynBioHub.
-1. Complete the survey table and accompanying questions for Task 6. 
+1. Complete the survey table and accompanying questions for Task 6. [Task 6 Survey Form](https://forms.gle/139fr1i6DrQjuLgz9)
 
