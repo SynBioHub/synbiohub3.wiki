@@ -154,7 +154,7 @@ cd SynBioHubWorkshop/igem-data
 node upload.js
 ```
 
-You may get an error that "cannot find module 'request'". Run:
+You may get an error that says "cannot find module 'request'". Run:
 
 ```
 npm install request
