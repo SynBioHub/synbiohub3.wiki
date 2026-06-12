@@ -204,7 +204,7 @@ Thank you for your participation.
 
 You will be asked to complete a series of tasks using the SynBioHub system. These tasks are designed to reflect common activities such as searching for biological parts, submitting data, and managing collections.
 
-You will complete tasks in both SynBioHub1 and SynBioHub2. You will be told before you start which order to use the systems. 
+You will complete tasks in both SynBioHub1 and SynBioHub2. You will be told before you start which order to use the systems. If your participant ID is odd, you will start with SynBioHub1. If your participant ID is even, please start with SynBioHub2. 
 
 The goal of this study is to understand user experiences with the system and to evaluate how well it supports common tasks.
 
@@ -222,15 +222,15 @@ Create a new account, access the system, and update your profile. Complete the t
 
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned. 
 1. Locate the option to register a new account in the top right of the screen.
-1. Fill out all required boxes with relevant information
-1. Complete the registration process. If this is your second time completing this task, create a user separate from the first account. 
+1. Fill out all required boxes with relevant information. If this is your second time completing this task, create a user separate from the first account. Also, please make this user separate from the admin account created earlier.
+1. Complete the registration process. 
 1. Log out of the system.
 1. Log back in using your credentials you used to create the account.
 1. Navigate to your profile page in the top right.
 1. Update your affiliation.
 1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. You will need to register a second, different account for the second SynBioHub. 
-1. Complete the survey table for Task 1.
+1. Complete the survey table and accompanying questions for Task 1. 
 
 ---
 
@@ -245,10 +245,10 @@ Explore collections and search for a biological part.
 1. Return to the home page.
 1. Click search designs. 
 1. Use the search feature to search for a biological part. In the search bar, type “LacI”.
-1. Apply at least one filter to the search results. Let’s apply a part role filter, so:promoter. On SynBioHub1, this is done through advanced search while SynBioHub2 allows you to filter items in the sidebar.
+1. Apply at least one filter to the search results. Let’s apply a part role filter, so:promoter. You should see 6 results. On SynBioHub1, this is done through advanced search while SynBioHub2 allows you to filter items in the sidebar.
 1. Review the results list.
 1. Repeat the above steps for the other version of SynBioHub. 
-1. Once you have completed the above steps, please fill out the table for task 2
+1. Complete the survey table and accompanying questions for Task 2. 
 
 ---
  
@@ -256,16 +256,18 @@ Explore collections and search for a biological part.
 Explore and interpret visualization features for a biological part or design.
  
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
-1. From the results list from task 2 in SynBioHub1, locate the biological part/design “BBa_F2620”
-1. Open the part/design page
-1. Examine the metadata of the part
-1. Examine the displayed structure, components, or relationships
+1. Navigate to the Home page. 
+1. Return to the search page. In the search bar, search for the biological part/design “BBa_F2620”
+1. Open the part/design page with BBa_F2620 as the ID. 
+1. Examine the metadata of the part.
+1. Examine the displayed structure, components, or relationships.
 1. Minimize and reopen some of the tables. On SynBioHub2, you can move the tables around as well. 
-1. Click on the sequence object
-1. Return the main part page and scroll to the component Sequence Visualization. Compare this to the sequence on the previous page. 
+1. Click on the sequence object. Afterwards, return to the previous page. 
+1. Return to the main part page and scroll to the component Sequence Visualization. Compare this to the sequence on the previous page. 
+1. Click on the luxR part inside the Sequence Visualization. Afterwards, return to the previous page.
 1. Check out the components table. Take note that the five parts in this table make up the entire BBa_F2620 Pops Receiver part. Click on the “BBa_R0040” part and take note of its visualization.
-1. Once you have completed the above steps, repeat the steps for SynBioHub2
-1. Please fill out the table for Task 3
+1. Once you have completed the above steps, repeat the steps for the other version of SynBioHub
+1. Complete the survey table and accompanying questions for Task 3. 
 
 ---
  
@@ -281,7 +283,7 @@ Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3
 1. Submit the part to the collection
 1. Click on the submission you submitted to make sure it was properly submitted.
 1. Repeat the above steps for SynBioHub2
-1. Fill out the table for Task 4
+1. Complete the survey table and accompanying questions for Task 4. 
 
 ---
  
@@ -298,7 +300,7 @@ Locate your submitted part and update its information.
 1. Edit the mutable field “description”. Enter a description describing this task. 
 1. Save your changes 
 1. Repeat the above steps for SynBioHub2 
-1. Fill out the table for Task 5
+1. Complete the survey table and accompanying questions for Task 5. 
 
 ---
  
@@ -314,5 +316,5 @@ Download, share, and make your collection publicly accessible.
 1. Locate the option to make the collection public
 1. Publish the collection as a new public collection
 1. Once you have completed the above steps, please repeat them for SynBioHub2
-1. Fill out the table for the last task, Task 6
+1. Complete the survey table and accompanying questions for Task 6. 
 
