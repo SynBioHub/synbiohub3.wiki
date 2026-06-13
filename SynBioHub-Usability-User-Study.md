@@ -296,6 +296,8 @@ Locate your submitted part and update its information.
 1. Set the collection to show all objects. 
 1. Edit the mutable field “description”. Enter a description describing this task. 
 1. Save your changes.
+1. Edit the mutable field “references”. Enter the PubMedID "31423466". 
+1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. 
 1. Complete the survey table and accompanying questions for Task 5. Use ctrl+click on the link to open in a new tab. [Task 5: Curation](https://forms.gle/N8aLreJTbMXoa8w77)
 
