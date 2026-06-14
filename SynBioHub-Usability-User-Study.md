@@ -294,8 +294,11 @@ Locate your submitted part and update its information.
 1. Navigate to the home page.
 1. Go to your submissions section. Click on the collection you created in the previous task
 1. Set the collection to show all objects. 
-1. Edit the mutable field “description”. Enter a description describing this task. 
-1. Save your changes.
+1. Filter the members of the collection to show Module1. 
+1. Open the Module1 part.
+1. Change the name of the part to "Genetic Toggle Switch". 
+1. Change the description of the part to "This is the module for the genetic toggle switch". 
+1. Make sure to save your changes.
 1. Edit the mutable field “references”. Enter the PubMedID "31423466". 
 1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. 
