@@ -224,6 +224,7 @@ Create a new account, access the system, and update your profile. Complete the t
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned. 
 1. Locate the option to register a new account in the top right of the screen.
 1. Fill out all required boxes with relevant information. If this is your second time completing this task, create a user separate from the first account. Also, please make this user separate from the admin account created earlier.
+1. To make things simpler, you can create a "sbh1" user for SynBioHub1 and a "sbh2" user for SynBioHub2.
 1. Complete the registration process. 
 1. Log out of the system.
 1. Log back in using your credentials you used to create the account.
@@ -239,6 +240,7 @@ Create a new account, access the system, and update your profile. Complete the t
 Explore collections and search for a biological part.
  
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Make sure you're the "sbh1" user if using SynBioHub1 or you're the "sbh2" user if using SynBioHub2. You can do this by clicking the user account button in the top right and seeing which account is logged in. 
 1. Navigate to the home page. Click on browse design collections.
 1. Open the collection, iGEM Parts Registry, and view its contents.
 1. Change the filter to "Show All Objects". 
@@ -257,6 +259,7 @@ Explore collections and search for a biological part.
 Explore and interpret visualization features for a biological part or design.
  
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Make sure you're the "sbh1" user if using SynBioHub1 or you're the "sbh2" user if using SynBioHub2.
 1. Navigate to the Home page. 
 1. Return to the search page. In the search bar, search for the biological part/design “BBa_F2620”
 1. Open the part/design page with BBa_F2620 as the ID. 
@@ -276,6 +279,7 @@ Explore and interpret visualization features for a biological part or design.
 Create a new collection and submit a biological part.
  
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Make sure you're the "sbh1" user if using SynBioHub1 or you're the "sbh2" user if using SynBioHub2.
 1. Return to the home page. 
 1. Navigate to the submit panel.
 1. Enter all required information for a new collection. Each time you do this, you need to create a unique new collection. 
@@ -292,6 +296,7 @@ Provided File: [GeneticToggleSwitchDemo](https://github.com/SynBioHub/synbiohub3
 Locate your submitted part and update its information.
 
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Make sure you're the "sbh1" user if using SynBioHub1 or you're the "sbh2" user if using SynBioHub2.
 1. Navigate to the home page.
 1. Go to your submissions section. Click on the collection you created in the previous task
 1. Set the collection to show all objects. 
@@ -312,6 +317,7 @@ Locate your submitted part and update its information.
 Download, share, and make your collection publicly accessible.
  
 1. Navigate to a local version of SynBioHub1: http://localhost:7777 or SynBioHub2: http://localhost:3333, as assigned.
+1. Make sure you're the "sbh1" user if using SynBioHub1 or you're the "sbh2" user if using SynBioHub2.
 1. Locate and open the collection you submitted in Task 4 and opened in Task 5.
 1. Locate the download options and download the collection in SBOL format.
 1. Locate the sharing options and generate or copy a shareable link.
