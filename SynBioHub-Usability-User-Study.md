@@ -185,6 +185,7 @@ You should now see the uploaded data.
 Thank you for your interest in participating in this study. Please follow the steps below:
 
 ## Step 1: Get your Participant ID from an administrator. 
+If you are doing this user study asynchronously, please email me (daniel.fang@colorado.edu) to receive your participant ID.
 
 ## Step 2: Complete the Screening Form
 Begin by completing the screening questionnaire to determine your eligibility for the study. Use ctrl+click on the link to open in a new tab. 
@@ -299,6 +300,7 @@ Locate your submitted part and update its information.
 1. Change the name of the part to "Genetic Toggle Switch". 
 1. Change the description of the part to "This is the module for the genetic toggle switch". 
 1. Make sure to save your changes.
+1. Return to the previous page, which should be the collection page. 
 1. Edit the mutable field “references”. Enter the PubMedID "31423466". 
 1. Save your changes.
 1. Repeat the above steps for the other version of SynBioHub. 
