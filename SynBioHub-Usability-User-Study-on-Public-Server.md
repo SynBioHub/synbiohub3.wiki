@@ -135,10 +135,7 @@ Download, share, and make your collection publicly accessible.
 1. Locate and open the collection you submitted in Task 4 and opened in Task 5.
 1. Locate the download options and download the collection in SBOL format.
 1. Locate the sharing options and generate or copy a shareable link.
-1. Add the second user you created as an owner of the collection.
-1. Navigate back to the collection containing your part.
-1. Locate the option to make the collection public.
-1. Publish the collection as a new public collection.
+1. Add the other user you created as an owner of the collection.
 1. Once you have completed the above steps, please repeat them for the other version of SynBioHub.
 1. Complete the survey table and accompanying questions for Task 6. Use ctrl+click on the link to open in a new tab. [Task 6: Share Content](https://forms.gle/139fr1i6DrQjuLgz9)
 
