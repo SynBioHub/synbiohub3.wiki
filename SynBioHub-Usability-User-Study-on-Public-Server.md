@@ -3,7 +3,7 @@
 Thank you for your interest in participating in this study. Please follow the steps below:
 
 ## Step 1: Get your Participant ID from an administrator. 
-If you are doing this user study asynchronously and have not received one yet, please email me (daniel.fang@colorado.edu) to receive your participant ID.
+If you are doing this user study asynchronously and have not received one yet, please email me (daniel.fang@colorado.edu) or message me on LinkedIn to receive your participant ID.
 
 ## Step 2: Review and Sign the Consent Form
 If you meet the eligibility requirements, the researcher will provide you with a copy of the consent form. If going through an online version, this will be done through docusign. Please read the form carefully and sign it if you agree to participate.
