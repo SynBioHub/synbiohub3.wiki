@@ -38,7 +38,7 @@ Create a new account, access the system, and update your profile. Complete the t
 1. Navigate to SynBioHub1: https://synbiohub.org or SynBioHub2: https://dev2.synbiohub.org, as assigned. 
 1. Locate the option to register a new account in the top right of the screen.
 1. Fill out all required boxes with relevant information. If this is your second time completing this task, create a user separate from the first account. Also, please make this user separate from the admin account created earlier.
-1. To make things simpler, you can create a "sbh1_participantID" user for SynBioHub1 and a "sbh2_participantID" user for SynBioHub2.
+1. To make things simpler, you can create a "sbh1participant{participantID}" user for SynBioHub1 and a "sbh2participant{participantID}" user for SynBioHub2. Fill in the curly braces with your participant ID.
 1. Complete the registration process. 
 1. Log out of the system.
 1. Log back in using your credentials you used to create the account.
